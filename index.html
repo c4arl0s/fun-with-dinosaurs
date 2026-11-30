@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dino Atlas Quiz | Fun with Dinosaurs</title>
+  <meta name="description" content="A multiple-choice game about where dinosaurs lived on Earth.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/dinosaurs.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="logo"><span aria-hidden="true">🦖</span> Dino Atlas Quiz</p>
+    <nav aria-label="Primary">
+      <ul role="list">
+        <li><button type="button" class="nav-btn" data-nav="setup" aria-pressed="true">Play</button></li>
+        <li><button type="button" class="nav-btn" data-nav="explore" aria-pressed="false">Explore database</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- SETUP -->
+    <section id="view-setup" class="view">
+      <h1 id="setup-title" tabindex="-1">Where did the dinosaurs walk?</h1>
+      <p class="lead">Test what you know about where dinosaur fossils have been found around the world. Pick your game settings below.</p>
+
+      <form id="setup-form" class="setup-card">
+        <fieldset>
+          <legend>Game mode</legend>
+          <div class="option-grid">
+            <label class="option">
+              <input type="radio" name="mode" value="continent" checked>
+              <span class="option-body">
+                <span class="option-title"><span aria-hidden="true">🌍</span> Where did it roam?</span>
+                <span class="option-desc">You get a dinosaur. Pick the continent it lived on.</span>
+              </span>
+            </label>
+            <label class="option">
+              <input type="radio" name="mode" value="dino">
+              <span class="option-body">
+                <span class="option-title"><span aria-hidden="true">🦕</span> Who roamed here?</span>
+                <span class="option-desc">You get a place. Pick the dinosaur found there.</span>
+              </span>
+            </label>
+            <label class="option">
+              <input type="radio" name="mode" value="country">
+              <span class="option-body">
+                <span class="option-title"><span aria-hidden="true">⛏️</span> Fossil hunter</span>
+                <span class="option-desc">Pick the country where its fossils were dug up.</span>
+              </span>
+            </label>
+            <label class="option">
+              <input type="radio" name="mode" value="mixed">
+              <span class="option-body">
+                <span class="option-title"><span aria-hidden="true">🎲</span> Mixed</span>
+                <span class="option-desc">A random mix of all three.</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="setup-row">
+          <fieldset>
+            <legend>Questions</legend>
+            <div class="pill-group">
+              <label class="pill"><input type="radio" name="rounds" value="5"><span>5</span></label>
+              <label class="pill"><input type="radio" name="rounds" value="10" checked><span>10</span></label>
+              <label class="pill"><input type="radio" name="rounds" value="20"><span>20</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Difficulty</legend>
+            <div class="pill-group">
+              <label class="pill"><input type="radio" name="difficulty" value="easy"><span>Easy · 3 choices</span></label>
+              <label class="pill"><input type="radio" name="difficulty" value="normal" checked><span>Normal · 4 choices</span></label>
+              <label class="pill"><input type="radio" name="difficulty" value="hard"><span>Hard · 6 choices</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <fieldset aria-describedby="continent-hint">
+          <legend>Continents to include</legend>
+          <p id="continent-hint" class="hint">Questions only use dinosaurs from the continents you pick.</p>
+          <div class="pill-group" id="continent-options"></div>
+        </fieldset>
+
+        <p id="setup-error" class="error" role="alert"></p>
+
+        <button type="submit" class="btn btn-primary btn-big">Start game <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+
+    <!-- GAME -->
+    <section id="view-game" class="view" hidden>
+      <div class="game-status">
+        <p><span class="visually-hidden">Question </span><strong id="q-index">1</strong> / <span id="q-total">10</span></p>
+        <p>Score: <strong id="score">0</strong></p>
+        <p>Streak: <strong id="streak">0</strong> <span aria-hidden="true">🔥</span></p>
+        <button type="button" id="quit-btn" class="btn btn-ghost">Quit</button>
+      </div>
+      <progress id="progress" max="10" value="0" aria-label="Game progress"></progress>
+
+      <article class="question-card">
+        <p class="mode-tag" id="mode-tag"></p>
+        <h1 id="question-title" tabindex="-1"></h1>
+        <dl class="clues" id="clues"></dl>
+
+        <div class="choices" id="choices" role="group" aria-labelledby="question-title"></div>
+        <p class="kbd-hint" aria-hidden="true">Tip: press the number keys to answer.</p>
+
+        <p id="feedback" class="feedback" role="status"></p>
+
+        <div id="fact-card" class="fact-card" hidden>
+          <h2 id="fact-name"></h2>
+          <dl id="fact-list" class="fact-list"></dl>
+          <p id="fact-text" class="fact-text"></p>
+        </div>
+
+        <button type="button" id="next-btn" class="btn btn-primary btn-big" hidden>Next question <span aria-hidden="true">→</span></button>
+      </article>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="view-results" class="view" hidden>
+      <div class="results-card">
+        <h1 id="results-title" tabindex="-1">Expedition complete!</h1>
+        <p class="stars" id="stars" aria-hidden="true"></p>
+        <p class="big-score"><span id="final-score">0</span> / <span id="final-total">0</span></p>
+        <p id="results-msg" class="lead"></p>
+        <ul role="list" class="results-stats">
+          <li>Best streak: <strong id="best-streak">0</strong></li>
+          <li>Your best in this setup: <strong id="best-score">–</strong></li>
+        </ul>
+        <div class="results-actions">
+          <button type="button" id="again-btn" class="btn btn-primary">Play again</button>
+          <button type="button" id="settings-btn" class="btn btn-secondary">Change settings</button>
+        </div>
+      </div>
+
+      <section id="review" class="review" hidden>
+        <h2 id="review-title">Fossils to dig up again</h2>
+        <ul role="list" id="review-list"></ul>
+      </section>
+    </section>
+
+    <!-- EXPLORE -->
+    <section id="view-explore" class="view" hidden>
+      <h1 id="explore-title" tabindex="-1">The dinosaur database</h1>
+      <p class="lead">Every dinosaur in the game, with where its fossils were found. The continents back then were in different places, but these are the places you'd go to dig them up today.</p>
+
+      <div class="explore-controls">
+        <div class="field">
+          <label for="filter-continent">Continent</label>
+          <select id="filter-continent">
+            <option value="">All continents</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="filter-search">Search</label>
+          <input id="filter-search" type="search" autocomplete="off" spellcheck="false">
+        </div>
+      </div>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="db-caption">
+        <table class="db-table">
+          <caption id="db-caption">Dinosaurs by location</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dinosaur</th>
+              <th scope="col">Continent</th>
+              <th scope="col">Countries</th>
+              <th scope="col">Famous fossil site</th>
+              <th scope="col">When</th>
+              <th scope="col">Diet</th>
+              <th scope="col">Length</th>
+            </tr>
+          </thead>
+          <tbody id="db-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fossil locations use present-day continents and countries. Sizes and dates are approximate.</p>
+  </footer>
+</body>
+</html>
