@@ -152,7 +152,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 12,
-      "fact": "Had one of the strongest bites of any land animal ever, strong enough to crush bone."
+      "fact": "Had one of the strongest bites of any land animal ever, strong enough to crush bone.",
+      "image": {
+        "file": "images/dinos/tyrannosaurus.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_TD.png"
+      }
     },
     {
       "id": "triceratops",
@@ -174,7 +183,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ceratopsian",
       "lengthM": 9,
-      "fact": "Lived at the same time and place as T. rex, and some of its fossils carry T. rex bite marks."
+      "fact": "Lived at the same time and place as T. rex, and some of its fossils carry T. rex bite marks.",
+      "image": {
+        "file": "images/dinos/triceratops.png",
+        "width": 640,
+        "height": 256,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Triceratops_TD.png"
+      }
     },
     {
       "id": "stegosaurus",
@@ -197,7 +215,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Stegosaur",
       "lengthM": 9,
-      "fact": "The spikes on its tail are nicknamed the 'thagomizer', a word borrowed from a Far Side cartoon."
+      "fact": "The spikes on its tail are nicknamed the 'thagomizer', a word borrowed from a Far Side cartoon.",
+      "image": {
+        "file": "images/dinos/stegosaurus.png",
+        "width": 640,
+        "height": 274,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stegosaurus_TD.png"
+      }
     },
     {
       "id": "allosaurus",
@@ -220,7 +247,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 9.5,
-      "fact": "The most common big predator of its time in North America. Utah's Cleveland-Lloyd Quarry has turned up thousands of its bones."
+      "fact": "The most common big predator of its time in North America. Utah's Cleveland-Lloyd Quarry has turned up thousands of its bones.",
+      "image": {
+        "file": "images/dinos/allosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Allosaurus_TD.png"
+      }
     },
     {
       "id": "brontosaurus",
@@ -241,7 +277,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 22,
-      "fact": "For over a century scientists filed it under Apatosaurus, until a 2015 study brought the name back."
+      "fact": "For over a century scientists filed it under Apatosaurus, until a 2015 study brought the name back.",
+      "image": {
+        "file": "images/dinos/brontosaurus.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Brontosaurus_TD.png"
+      }
     },
     {
       "id": "diplodocus",
@@ -262,7 +307,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 26,
-      "fact": "Its long, whip-like tail had about 80 vertebrae."
+      "fact": "Its long, whip-like tail had about 80 vertebrae.",
+      "image": {
+        "file": "images/dinos/diplodocus.png",
+        "width": 640,
+        "height": 182,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Diplodocus_TD.png"
+      }
     },
     {
       "id": "apatosaurus",
@@ -283,7 +337,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 23,
-      "fact": "Named 'deceptive lizard' because some of its tail bones looked like those of mosasaurs, which were sea reptiles."
+      "fact": "Named 'deceptive lizard' because some of its tail bones looked like those of mosasaurs, which were sea reptiles.",
+      "image": {
+        "file": "images/dinos/apatosaurus.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Apatosaurus_TD.png"
+      }
     },
     {
       "id": "deinonychus",
@@ -304,7 +367,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 3.4,
-      "fact": "Its discovery in the 1960s helped convince scientists that dinosaurs were active, bird-like animals."
+      "fact": "Its discovery in the 1960s helped convince scientists that dinosaurs were active, bird-like animals.",
+      "image": {
+        "file": "images/dinos/deinonychus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Deinonychus_TD.png"
+      }
     },
     {
       "id": "ankylosaurus",
@@ -326,7 +398,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ankylosaur",
       "lengthM": 7,
-      "fact": "Swung a heavy bony club at the end of its tail, and bony plates covered its body like a tank."
+      "fact": "Swung a heavy bony club at the end of its tail, and bony plates covered its body like a tank.",
+      "image": {
+        "file": "images/dinos/ankylosaurus.png",
+        "width": 640,
+        "height": 196,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_TD.png"
+      }
     },
     {
       "id": "parasaurolophus",
@@ -348,7 +429,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Hadrosaur",
       "lengthM": 9.5,
-      "fact": "Its long, hollow head crest may have worked like a trombone to make deep, booming calls."
+      "fact": "Its long, hollow head crest may have worked like a trombone to make deep, booming calls.",
+      "image": {
+        "file": "images/dinos/parasaurolophus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_TD.png"
+      }
     },
     {
       "id": "pachycephalosaurus",
@@ -369,7 +459,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Pachycephalosaur",
       "lengthM": 4.5,
-      "fact": "The dome on top of its skull was up to 25 cm (10 in) of solid bone."
+      "fact": "The dome on top of its skull was up to 25 cm (10 in) of solid bone.",
+      "image": {
+        "file": "images/dinos/pachycephalosaurus.png",
+        "width": 640,
+        "height": 246,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_TD.png"
+      }
     },
     {
       "id": "edmontosaurus",
@@ -391,7 +490,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Hadrosaur",
       "lengthM": 12,
-      "fact": "One mummified fossil kept its skin, including a fleshy comb on its head like a rooster's."
+      "fact": "One mummified fossil kept its skin, including a fleshy comb on its head like a rooster's.",
+      "image": {
+        "file": "images/dinos/edmontosaurus.png",
+        "width": 640,
+        "height": 214,
+        "clear": true,
+        "artist": "Connor Ashbridge",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Edmontosaurus_regalis.png"
+      }
     },
     {
       "id": "albertosaurus",
@@ -412,7 +520,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 9,
-      "fact": "One fossil site in Alberta holds more than 20 of them, which suggests they may have lived in groups."
+      "fact": "One fossil site in Alberta holds more than 20 of them, which suggests they may have lived in groups.",
+      "image": {
+        "file": "images/dinos/albertosaurus.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Albertosaurus_TD.png"
+      }
     },
     {
       "id": "styracosaurus",
@@ -433,7 +550,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ceratopsian",
       "lengthM": 5.5,
-      "fact": "Its frill had four to six long spikes, and it had one big horn on its nose."
+      "fact": "Its frill had four to six long spikes, and it had one big horn on its nose.",
+      "image": {
+        "file": "images/dinos/styracosaurus.png",
+        "width": 640,
+        "height": 344,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Styracosaurus_TD.png"
+      }
     },
     {
       "id": "chasmosaurus",
@@ -454,7 +580,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ceratopsian",
       "lengthM": 4.5,
-      "fact": "Its huge frill had big openings in the bone that kept it light."
+      "fact": "Its huge frill had big openings in the bone that kept it light.",
+      "image": {
+        "file": "images/dinos/chasmosaurus.png",
+        "width": 640,
+        "height": 422,
+        "clear": true,
+        "artist": "Nobu Tamura (http://spinops.blogspot.com)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chasmosaurus_BW_transparent.png"
+      }
     },
     {
       "id": "coelophysis",
@@ -475,7 +610,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 3,
-      "fact": "Hundreds of skeletons were found together at Ghost Ranch. It is the state fossil of New Mexico."
+      "fact": "Hundreds of skeletons were found together at Ghost Ranch. It is the state fossil of New Mexico.",
+      "image": {
+        "file": "images/dinos/coelophysis.png",
+        "width": 640,
+        "height": 256,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coelophysis_TD.png"
+      }
     },
     {
       "id": "dilophosaurus",
@@ -496,7 +640,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 7,
-      "fact": "The real animal had no neck frill and did not spit venom. It was also much bigger than the one in the movies."
+      "fact": "The real animal had no neck frill and did not spit venom. It was also much bigger than the one in the movies.",
+      "image": {
+        "file": "images/dinos/dilophosaurus.png",
+        "width": 640,
+        "height": 246,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dilophosaurus_TD.png"
+      }
     },
     {
       "id": "maiasaura",
@@ -517,7 +670,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Hadrosaur",
       "lengthM": 9,
-      "fact": "Nesting sites full of eggs and babies show that parents cared for their young."
+      "fact": "Nesting sites full of eggs and babies show that parents cared for their young.",
+      "image": {
+        "file": "images/dinos/maiasaura.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maiasaura_TD.png"
+      }
     },
     {
       "id": "ceratosaurus",
@@ -540,7 +702,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 6,
-      "fact": "Had a blade-like horn on its nose and a row of small bony plates down its back."
+      "fact": "Had a blade-like horn on its nose and a row of small bony plates down its back.",
+      "image": {
+        "file": "images/dinos/ceratosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_TD.png"
+      }
     },
     {
       "id": "camarasaurus",
@@ -561,7 +732,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 18,
-      "fact": "The most common sauropod found in North America's Morrison Formation."
+      "fact": "The most common sauropod found in North America's Morrison Formation.",
+      "image": {
+        "file": "images/dinos/camarasaurus.png",
+        "width": 640,
+        "height": 320,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Camarasaurus_TD.png"
+      }
     },
     {
       "id": "utahraptor",
@@ -582,7 +762,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 6,
-      "fact": "The largest known raptor. Its sickle-shaped foot claw was over 20 cm long."
+      "fact": "The largest known raptor. Its sickle-shaped foot claw was over 20 cm long.",
+      "image": {
+        "file": "images/dinos/utahraptor.png",
+        "width": 640,
+        "height": 256,
+        "clear": false,
+        "artist": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration.png"
+      }
     },
     {
       "id": "acrocanthosaurus",
@@ -603,7 +792,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 11.5,
-      "fact": "Tall spines on its backbone formed a thick, muscular ridge along its back."
+      "fact": "Tall spines on its backbone formed a thick, muscular ridge along its back.",
+      "image": {
+        "file": "images/dinos/acrocanthosaurus.png",
+        "width": 640,
+        "height": 213,
+        "clear": false,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_TD.png"
+      }
     },
     {
       "id": "ornithomimus",
@@ -625,7 +823,16 @@ window.DINO_DB = {
       "diet": "Omnivore",
       "group": "Theropod",
       "lengthM": 3.8,
-      "fact": "Looked a lot like an ostrich, had feathers, and was probably one of the fastest dinosaurs."
+      "fact": "Looked a lot like an ostrich, had feathers, and was probably one of the fastest dinosaurs.",
+      "image": {
+        "file": "images/dinos/ornithomimus.png",
+        "width": 640,
+        "height": 295,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ornithomimus_TD.png"
+      }
     },
     {
       "id": "coahuilaceratops",
@@ -646,7 +853,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ceratopsian",
       "lengthM": 6.7,
-      "fact": "Its brow horns may have been over 1 m long, among the longest of any horned dinosaur."
+      "fact": "Its brow horns may have been over 1 m long, among the longest of any horned dinosaur.",
+      "image": {
+        "file": "images/dinos/coahuilaceratops.jpg",
+        "width": 600,
+        "height": 445,
+        "clear": false,
+        "artist": "Nobu Tamura (http://spinops.blogspot.com)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coahuilaceratops_NT.jpg"
+      }
     },
     {
       "id": "argentinosaurus",
@@ -667,7 +883,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 35,
-      "fact": "One of the largest land animals ever. A single one of its backbones is about as tall as an adult person."
+      "fact": "One of the largest land animals ever. A single one of its backbones is about as tall as an adult person.",
+      "image": {
+        "file": "images/dinos/argentinosaurus.png",
+        "width": 640,
+        "height": 256,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_TD.png"
+      }
     },
     {
       "id": "giganotosaurus",
@@ -688,7 +913,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 12.5,
-      "fact": "Was a little longer than T. rex but had a lighter build."
+      "fact": "Was a little longer than T. rex but had a lighter build.",
+      "image": {
+        "file": "images/dinos/giganotosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_TD.png"
+      }
     },
     {
       "id": "carnotaurus",
@@ -709,7 +943,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 8,
-      "fact": "Had two bull-like horns above its eyes, and its arms were even tinier than T. rex's."
+      "fact": "Had two bull-like horns above its eyes, and its arms were even tinier than T. rex's.",
+      "image": {
+        "file": "images/dinos/carnotaurus.png",
+        "width": 640,
+        "height": 256,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carnotaurus_TD.png"
+      }
     },
     {
       "id": "herrerasaurus",
@@ -730,7 +973,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Early saurischian",
       "lengthM": 4.5,
-      "fact": "One of the earliest known dinosaurs, a hunter from the very start of the age of dinosaurs."
+      "fact": "One of the earliest known dinosaurs, a hunter from the very start of the age of dinosaurs.",
+      "image": {
+        "file": "images/dinos/herrerasaurus.png",
+        "width": 640,
+        "height": 196,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_TD.png"
+      }
     },
     {
       "id": "eoraptor",
@@ -751,7 +1003,16 @@ window.DINO_DB = {
       "diet": "Omnivore",
       "group": "Early saurischian",
       "lengthM": 1,
-      "fact": "About the size of a fox, it is one of the oldest dinosaurs ever found."
+      "fact": "About the size of a fox, it is one of the oldest dinosaurs ever found.",
+      "image": {
+        "file": "images/dinos/eoraptor.png",
+        "width": 640,
+        "height": 347,
+        "clear": false,
+        "artist": "w:en:user:Debivort",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eoraptor_lunensis.png"
+      }
     },
     {
       "id": "amargasaurus",
@@ -772,7 +1033,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 10,
-      "fact": "Had two rows of tall spines running down its neck."
+      "fact": "Had two rows of tall spines running down its neck.",
+      "image": {
+        "file": "images/dinos/amargasaurus.png",
+        "width": 640,
+        "height": 296,
+        "clear": false,
+        "artist": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amargasaurus_Reconstruction_Fred_Wierum.png"
+      }
     },
     {
       "id": "patagotitan",
@@ -793,7 +1063,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 37,
-      "fact": "Its cast at the American Museum of Natural History is so long that its head sticks out of the gallery."
+      "fact": "Its cast at the American Museum of Natural History is so long that its head sticks out of the gallery.",
+      "image": {
+        "file": "images/dinos/patagotitan.png",
+        "width": 640,
+        "height": 320,
+        "clear": true,
+        "artist": "UnexpectedDinoLesson",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Patagotitan_TD.png"
+      }
     },
     {
       "id": "mapusaurus",
@@ -814,7 +1093,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 11.5,
-      "fact": "Several were found buried together, which hints they may have hunted in groups."
+      "fact": "Several were found buried together, which hints they may have hunted in groups.",
+      "image": {
+        "file": "images/dinos/mapusaurus.png",
+        "width": 640,
+        "height": 380,
+        "clear": false,
+        "artist": "Bidnat",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mapusaurus_Reconstruction.png"
+      }
     },
     {
       "id": "irritator",
@@ -835,7 +1123,16 @@ window.DINO_DB = {
       "diet": "Piscivore",
       "group": "Theropod",
       "lengthM": 6.5,
-      "fact": "Named because scientists were irritated to find that fossil dealers had altered its skull with plaster."
+      "fact": "Named because scientists were irritated to find that fossil dealers had altered its skull with plaster.",
+      "image": {
+        "file": "images/dinos/irritator.jpg",
+        "width": 640,
+        "height": 346,
+        "clear": false,
+        "artist": "Fred Wierum",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Irritator_Life_Reconstruction.jpg"
+      }
     },
     {
       "id": "staurikosaurus",
@@ -856,7 +1153,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Early saurischian",
       "lengthM": 2.2,
-      "fact": "One of Brazil's oldest dinosaurs, named after the Southern Cross stars, which you can only see from the Southern Hemisphere."
+      "fact": "One of Brazil's oldest dinosaurs, named after the Southern Cross stars, which you can only see from the Southern Hemisphere.",
+      "image": {
+        "file": "images/dinos/staurikosaurus.png",
+        "width": 640,
+        "height": 351,
+        "clear": false,
+        "artist": "JohnnyMingau",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Staurikosaurus-mingau-colour.png"
+      }
     },
     {
       "id": "spinosaurus",
@@ -878,7 +1184,16 @@ window.DINO_DB = {
       "diet": "Piscivore",
       "group": "Theropod",
       "lengthM": 14,
-      "fact": "Had a huge sail on its back and spent lots of time in rivers hunting fish."
+      "fact": "Had a huge sail on its back and spent lots of time in rivers hunting fish.",
+      "image": {
+        "file": "images/dinos/spinosaurus.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Spinosaurus_TD.png"
+      }
     },
     {
       "id": "carcharodontosaurus",
@@ -900,7 +1215,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 12,
-      "fact": "Named for its jagged teeth, which look like a great white shark's."
+      "fact": "Named for its jagged teeth, which look like a great white shark's.",
+      "image": {
+        "file": "images/dinos/carcharodontosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_TD.png"
+      }
     },
     {
       "id": "giraffatitan",
@@ -921,7 +1245,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 22,
-      "fact": "Its skeleton at Berlin's Natural History Museum is one of the tallest mounted dinosaurs in the world."
+      "fact": "Its skeleton at Berlin's Natural History Museum is one of the tallest mounted dinosaurs in the world.",
+      "image": {
+        "file": "images/dinos/giraffatitan.png",
+        "width": 640,
+        "height": 407,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Giraffatitan_TD.png"
+      }
     },
     {
       "id": "kentrosaurus",
@@ -942,7 +1275,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Stegosaur",
       "lengthM": 4.5,
-      "fact": "An African cousin of Stegosaurus, with long spikes on its shoulders and tail."
+      "fact": "An African cousin of Stegosaurus, with long spikes on its shoulders and tail.",
+      "image": {
+        "file": "images/dinos/kentrosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_TD.png"
+      }
     },
     {
       "id": "suchomimus",
@@ -963,7 +1305,16 @@ window.DINO_DB = {
       "diet": "Piscivore",
       "group": "Theropod",
       "lengthM": 9.5,
-      "fact": "Its long, crocodile-like snout was perfect for catching fish."
+      "fact": "Its long, crocodile-like snout was perfect for catching fish.",
+      "image": {
+        "file": "images/dinos/suchomimus.png",
+        "width": 640,
+        "height": 224,
+        "clear": true,
+        "artist": "Connor Ashbridge",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Suchomimus_tenerensis.png"
+      }
     },
     {
       "id": "ouranosaurus",
@@ -984,7 +1335,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ornithopod",
       "lengthM": 8,
-      "fact": "Had a tall ridge along its back, held up by long spines."
+      "fact": "Had a tall ridge along its back, held up by long spines.",
+      "image": {
+        "file": "images/dinos/ouranosaurus.png",
+        "width": 640,
+        "height": 278,
+        "clear": true,
+        "artist": "Audrey.m.horn",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_nigeriensis_restoration.png"
+      }
     },
     {
       "id": "nigersaurus",
@@ -1005,7 +1365,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 9,
-      "fact": "Its wide, flat mouth held over 500 teeth, and a worn tooth could be replaced in about two weeks."
+      "fact": "Its wide, flat mouth held over 500 teeth, and a worn tooth could be replaced in about two weeks.",
+      "image": {
+        "file": "images/dinos/nigersaurus.png",
+        "width": 640,
+        "height": 182,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nigersaurus_TD.png"
+      }
     },
     {
       "id": "massospondylus",
@@ -1028,7 +1397,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropodomorph",
       "lengthM": 5,
-      "fact": "Some of the oldest known dinosaur nests, with embryos still inside the eggs, belong to it."
+      "fact": "Some of the oldest known dinosaur nests, with embryos still inside the eggs, belong to it.",
+      "image": {
+        "file": "images/dinos/massospondylus.png",
+        "width": 640,
+        "height": 196,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Massospondylus_TD.png"
+      }
     },
     {
       "id": "majungasaurus",
@@ -1049,7 +1427,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 7,
-      "fact": "Tooth marks on its bones show it sometimes ate others of its own kind."
+      "fact": "Tooth marks on its bones show it sometimes ate others of its own kind.",
+      "image": {
+        "file": "images/dinos/majungasaurus.png",
+        "width": 640,
+        "height": 182,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Majungasaurus_TD.png"
+      }
     },
     {
       "id": "heterodontosaurus",
@@ -1070,7 +1457,16 @@ window.DINO_DB = {
       "diet": "Omnivore",
       "group": "Early ornithischian",
       "lengthM": 1.2,
-      "fact": "Had three different kinds of teeth, including tusks."
+      "fact": "Had three different kinds of teeth, including tusks.",
+      "image": {
+        "file": "images/dinos/heterodontosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_TD.png"
+      }
     },
     {
       "id": "lesothosaurus",
@@ -1092,7 +1488,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Early ornithischian",
       "lengthM": 1,
-      "fact": "A small, fast plant-eater named after the country of Lesotho."
+      "fact": "A small, fast plant-eater named after the country of Lesotho.",
+      "image": {
+        "file": "images/dinos/lesothosaurus.png",
+        "width": 640,
+        "height": 211,
+        "clear": false,
+        "artist": "Jack Wood",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lesothosaurus_diagnosticus.png"
+      }
     },
     {
       "id": "iguanodon",
@@ -1116,7 +1521,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ornithopod",
       "lengthM": 10,
-      "fact": "Its thumb was a big spike, and early scientists put it on its nose by mistake."
+      "fact": "Its thumb was a big spike, and early scientists put it on its nose by mistake.",
+      "image": {
+        "file": "images/dinos/iguanodon.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Iguanodon_TD.png"
+      }
     },
     {
       "id": "megalosaurus",
@@ -1137,7 +1551,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 6,
-      "fact": "In 1824 it became the first dinosaur ever given a scientific name."
+      "fact": "In 1824 it became the first dinosaur ever given a scientific name.",
+      "image": {
+        "file": "images/dinos/megalosaurus.png",
+        "width": 640,
+        "height": 182,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Megalosaurus_TD.png"
+      }
     },
     {
       "id": "baryonyx",
@@ -1158,7 +1581,16 @@ window.DINO_DB = {
       "diet": "Piscivore",
       "group": "Theropod",
       "lengthM": 8,
-      "fact": "Fish scales were found in its stomach, which proves it ate fish."
+      "fact": "Fish scales were found in its stomach, which proves it ate fish.",
+      "image": {
+        "file": "images/dinos/baryonyx.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baryonyx_TD.png"
+      }
     },
     {
       "id": "compsognathus",
@@ -1180,7 +1612,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 1,
-      "fact": "One of the smallest dinosaurs, about the size of a turkey. One fossil has a lizard in its stomach."
+      "fact": "One of the smallest dinosaurs, about the size of a turkey. One fossil has a lizard in its stomach.",
+      "image": {
+        "file": "images/dinos/compsognathus.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png"
+      }
     },
     {
       "id": "archaeopteryx",
@@ -1201,7 +1642,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 0.5,
-      "fact": "Part dinosaur, part bird: it had feathered wings but also teeth and a long, bony tail."
+      "fact": "Part dinosaur, part bird: it had feathered wings but also teeth and a long, bony tail.",
+      "image": {
+        "file": "images/dinos/archaeopteryx.png",
+        "width": 640,
+        "height": 373,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_TD.png"
+      }
     },
     {
       "id": "plateosaurus",
@@ -1224,7 +1674,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropodomorph",
       "lengthM": 8,
-      "fact": "Over 100 skeletons have been found, so scientists know it very well."
+      "fact": "Over 100 skeletons have been found, so scientists know it very well.",
+      "image": {
+        "file": "images/dinos/plateosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plateosaurus_TD.png"
+      }
     },
     {
       "id": "hypsilophodon",
@@ -1245,7 +1704,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ornithopod",
       "lengthM": 2,
-      "fact": "A small, fast plant-eater from England's Isle of Wight."
+      "fact": "A small, fast plant-eater from England's Isle of Wight.",
+      "image": {
+        "file": "images/dinos/hypsilophodon.png",
+        "width": 640,
+        "height": 234,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hypsilophodon_TD.png"
+      }
     },
     {
       "id": "scelidosaurus",
@@ -1266,7 +1734,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ankylosaur",
       "lengthM": 4,
-      "fact": "One of the earliest armored dinosaurs, covered in rows of bony studs."
+      "fact": "One of the earliest armored dinosaurs, covered in rows of bony studs.",
+      "image": {
+        "file": "images/dinos/scelidosaurus.png",
+        "width": 640,
+        "height": 196,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Scelidosaurus_TD.png"
+      }
     },
     {
       "id": "europasaurus",
@@ -1287,7 +1764,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 6,
-      "fact": "A mini sauropod that lived on an island. With little food around, its kind evolved to be small."
+      "fact": "A mini sauropod that lived on an island. With little food around, its kind evolved to be small.",
+      "image": {
+        "file": "images/dinos/europasaurus.png",
+        "width": 640,
+        "height": 407,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Europasaurus_TD.png"
+      }
     },
     {
       "id": "magyarosaurus",
@@ -1308,7 +1794,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 6,
-      "fact": "Another mini sauropod, from an island in what is now Transylvania."
+      "fact": "Another mini sauropod, from an island in what is now Transylvania.",
+      "image": {
+        "file": "images/dinos/magyarosaurus.jpg",
+        "width": 640,
+        "height": 344,
+        "clear": false,
+        "artist": "Anonymous Dinonerd",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Magyarosaurus_dacus.jpg"
+      }
     },
     {
       "id": "velociraptor",
@@ -1330,7 +1825,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 2,
-      "fact": "The real animal was about the size of a turkey and had feathers, unlike the movie version."
+      "fact": "The real animal was about the size of a turkey and had feathers, unlike the movie version.",
+      "image": {
+        "file": "images/dinos/velociraptor.png",
+        "width": 640,
+        "height": 213,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Velociraptor_TD.png"
+      }
     },
     {
       "id": "protoceratops",
@@ -1352,7 +1856,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ceratopsian",
       "lengthM": 1.8,
-      "fact": "The famous 'Fighting Dinosaurs' fossil shows one locked in battle with a Velociraptor."
+      "fact": "The famous 'Fighting Dinosaurs' fossil shows one locked in battle with a Velociraptor.",
+      "image": {
+        "file": "images/dinos/protoceratops.png",
+        "width": 640,
+        "height": 320,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Protoceratops_TD.png"
+      }
     },
     {
       "id": "oviraptor",
@@ -1373,7 +1886,16 @@ window.DINO_DB = {
       "diet": "Omnivore",
       "group": "Theropod",
       "lengthM": 1.6,
-      "fact": "Its name means 'egg thief', but later fossils showed its relatives sitting on their own eggs."
+      "fact": "Its name means 'egg thief', but later fossils showed its relatives sitting on their own eggs.",
+      "image": {
+        "file": "images/dinos/oviraptor.png",
+        "width": 640,
+        "height": 373,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oviraptor_TD.png"
+      }
     },
     {
       "id": "gallimimus",
@@ -1394,7 +1916,16 @@ window.DINO_DB = {
       "diet": "Omnivore",
       "group": "Theropod",
       "lengthM": 6,
-      "fact": "An ostrich-like runner, famous from the stampede scene in Jurassic Park."
+      "fact": "An ostrich-like runner, famous from the stampede scene in Jurassic Park.",
+      "image": {
+        "file": "images/dinos/gallimimus.png",
+        "width": 640,
+        "height": 424,
+        "clear": false,
+        "artist": "PaleoNeolitic",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png"
+      }
     },
     {
       "id": "therizinosaurus",
@@ -1415,7 +1946,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Theropod",
       "lengthM": 10,
-      "fact": "Had claws about 1 m long, but probably ate plants."
+      "fact": "Had claws about 1 m long, but probably ate plants.",
+      "image": {
+        "file": "images/dinos/therizinosaurus.png",
+        "width": 640,
+        "height": 407,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_TD.png"
+      }
     },
     {
       "id": "tarbosaurus",
@@ -1437,7 +1977,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 10,
-      "fact": "A close Asian cousin of T. rex."
+      "fact": "A close Asian cousin of T. rex.",
+      "image": {
+        "file": "images/dinos/tarbosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_TD.png"
+      }
     },
     {
       "id": "deinocheirus",
@@ -1458,7 +2007,16 @@ window.DINO_DB = {
       "diet": "Omnivore",
       "group": "Theropod",
       "lengthM": 11,
-      "fact": "For almost 50 years, all anyone had found were its giant arms. Later fossils showed a duck-billed giant with a hump."
+      "fact": "For almost 50 years, all anyone had found were its giant arms. Later fossils showed a duck-billed giant with a hump.",
+      "image": {
+        "file": "images/dinos/deinocheirus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Deinocheirus_TD.png"
+      }
     },
     {
       "id": "mamenchisaurus",
@@ -1479,7 +2037,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 26,
-      "fact": "Had one of the longest necks of any animal ever, about half its body length."
+      "fact": "Had one of the longest necks of any animal ever, about half its body length.",
+      "image": {
+        "file": "images/dinos/mamenchisaurus.png",
+        "width": 640,
+        "height": 320,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_TD.png"
+      }
     },
     {
       "id": "shunosaurus",
@@ -1500,7 +2067,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 9.5,
-      "fact": "A sauropod with a small spiked club at the end of its tail."
+      "fact": "A sauropod with a small spiked club at the end of its tail.",
+      "image": {
+        "file": "images/dinos/shunosaurus.jpg",
+        "width": 640,
+        "height": 268,
+        "clear": false,
+        "artist": "User:Smokeybjb (Edits by User:Paleocolour)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Shunosaurus_life_restoration.jpg"
+      }
     },
     {
       "id": "guanlong",
@@ -1521,7 +2097,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 3,
-      "fact": "An early relative of T. rex with a showy crest on its head."
+      "fact": "An early relative of T. rex with a showy crest on its head.",
+      "image": {
+        "file": "images/dinos/guanlong.png",
+        "width": 640,
+        "height": 266,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Guanlong_TD.png"
+      }
     },
     {
       "id": "sinosauropteryx",
@@ -1542,7 +2127,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 1,
-      "fact": "The first non-bird dinosaur ever found with feathers. Its tail had ginger and white stripes."
+      "fact": "The first non-bird dinosaur ever found with feathers. Its tail had ginger and white stripes.",
+      "image": {
+        "file": "images/dinos/sinosauropteryx.png",
+        "width": 640,
+        "height": 237,
+        "clear": true,
+        "artist": "Ddinodan",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_lingyuanensis.png"
+      }
     },
     {
       "id": "microraptor",
@@ -1563,7 +2157,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 0.8,
-      "fact": "Had feathered wings on its arms and its legs, and the feathers were a shiny, rainbow-tinted black."
+      "fact": "Had feathered wings on its arms and its legs, and the feathers were a shiny, rainbow-tinted black.",
+      "image": {
+        "file": "images/dinos/microraptor.png",
+        "width": 640,
+        "height": 396,
+        "clear": false,
+        "artist": "Fred Wierum",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Microraptor_Restoration.png"
+      }
     },
     {
       "id": "yutyrannus",
@@ -1584,7 +2187,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 9,
-      "fact": "The largest animal known to have had feathers. It was an early relative of T. rex."
+      "fact": "The largest animal known to have had feathers. It was an early relative of T. rex.",
+      "image": {
+        "file": "images/dinos/yutyrannus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yutyrannus_TD.png"
+      }
     },
     {
       "id": "psittacosaurus",
@@ -1607,7 +2219,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ceratopsian",
       "lengthM": 2,
-      "fact": "Named for its parrot-like beak. Some fossils still show the colors of its skin."
+      "fact": "Named for its parrot-like beak. Some fossils still show the colors of its skin.",
+      "image": {
+        "file": "images/dinos/psittacosaurus.png",
+        "width": 640,
+        "height": 295,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_TD.png"
+      }
     },
     {
       "id": "rajasaurus",
@@ -1628,7 +2249,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 7,
-      "fact": "India's 'king lizard' had a small horn on top of its head."
+      "fact": "India's 'king lizard' had a small horn on top of its head.",
+      "image": {
+        "file": "images/dinos/rajasaurus.png",
+        "width": 640,
+        "height": 196,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rajasaurus_TD.png"
+      }
     },
     {
       "id": "fukuiraptor",
@@ -1649,7 +2279,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 4.2,
-      "fact": "One of the first big meat-eating dinosaurs found in Japan."
+      "fact": "One of the first big meat-eating dinosaurs found in Japan.",
+      "image": {
+        "file": "images/dinos/fukuiraptor.jpg",
+        "width": 640,
+        "height": 263,
+        "clear": false,
+        "artist": "Nobu Tamura (https://spinops.blogspot.com)",
+        "license": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Fukuiraptor_BW.jpg"
+      }
     },
     {
       "id": "muttaburrasaurus",
@@ -1670,7 +2309,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ornithopod",
       "lengthM": 8,
-      "fact": "Had a bump on its snout that may have helped it make sounds."
+      "fact": "Had a bump on its snout that may have helped it make sounds.",
+      "image": {
+        "file": "images/dinos/muttaburrasaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_TD.png"
+      }
     },
     {
       "id": "australovenator",
@@ -1691,7 +2339,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 6,
-      "fact": "Nicknamed 'Banjo', it is the most complete meat-eating dinosaur found in Australia."
+      "fact": "Nicknamed 'Banjo', it is the most complete meat-eating dinosaur found in Australia.",
+      "image": {
+        "file": "images/dinos/australovenator.png",
+        "width": 640,
+        "height": 246,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Australovenator_TD.png"
+      }
     },
     {
       "id": "diamantinasaurus",
@@ -1712,7 +2369,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 16,
-      "fact": "Nicknamed 'Matilda', this giant plant-eater was found near Banjo."
+      "fact": "Nicknamed 'Matilda', this giant plant-eater was found near Banjo.",
+      "image": {
+        "file": "images/dinos/diamantinasaurus.png",
+        "width": 640,
+        "height": 186,
+        "clear": false,
+        "artist": "Artwork: T. Tischler, Australian Age of Dinosaurs Museum of Natural History.",
+        "license": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Diamantinasaurus.png"
+      }
     },
     {
       "id": "leaellynasaura",
@@ -1733,7 +2399,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ornithopod",
       "lengthM": 1,
-      "fact": "Lived near the South Pole and survived months of winter darkness."
+      "fact": "Lived near the South Pole and survived months of winter darkness.",
+      "image": {
+        "file": "images/dinos/leaellynasaura.png",
+        "width": 640,
+        "height": 201,
+        "clear": true,
+        "artist": "Danny Cicchetti",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leaellynasaura_transparent.png"
+      }
     },
     {
       "id": "minmi",
@@ -1754,28 +2429,46 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ankylosaur",
       "lengthM": 3,
-      "fact": "A small armored dinosaur. Its name is one of the shortest of any dinosaur."
+      "fact": "A small armored dinosaur. Its name is one of the shortest of any dinosaur.",
+      "image": {
+        "file": "images/dinos/minmi.jpg",
+        "width": 640,
+        "height": 480,
+        "clear": false,
+        "artist": "Mistvan",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Minmi-01-ZOO.Dvur.Kralove.jpg"
+      }
     },
     {
-      "id": "rhoetosaurus",
-      "name": "Rhoetosaurus",
-      "meaning": "Rhoetos' lizard, after a giant from Greek myth",
+      "id": "wintonotitan",
+      "name": "Wintonotitan",
+      "meaning": "Winton titan",
       "continents": [
         "Australia"
       ],
       "countries": [
         "Australia"
       ],
-      "site": "Walloon Coal Measures, Queensland",
-      "period": "Middle Jurassic",
+      "site": "Winton Formation, Queensland",
+      "period": "Late Cretaceous",
       "mya": [
-        172,
-        168
+        96,
+        93
       ],
       "diet": "Herbivore",
       "group": "Sauropod",
       "lengthM": 15,
-      "fact": "Australia's best-known Jurassic sauropod."
+      "fact": "Its first bones were found in 1974, but it took until 2009 for scientists to give it its own name.",
+      "image": {
+        "file": "images/dinos/wintonotitan.png",
+        "width": 640,
+        "height": 198,
+        "clear": false,
+        "artist": "Artwork: T. Tischler, Australian Age of Dinosaurs Museum of Natural History.",
+        "license": "CC BY 2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Wintonotitan.png"
+      }
     },
     {
       "id": "cryolophosaurus",
@@ -1796,7 +2489,16 @@ window.DINO_DB = {
       "diet": "Carnivore",
       "group": "Theropod",
       "lengthM": 6.5,
-      "fact": "Its head crest looked like a pompadour hairstyle, so it got the nickname 'Elvisaurus'."
+      "fact": "Its head crest looked like a pompadour hairstyle, so it got the nickname 'Elvisaurus'.",
+      "image": {
+        "file": "images/dinos/cryolophosaurus.png",
+        "width": 640,
+        "height": 228,
+        "clear": true,
+        "artist": "TotalDino",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_TD.png"
+      }
     },
     {
       "id": "glacialisaurus",
@@ -1817,7 +2519,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Sauropodomorph",
       "lengthM": 6,
-      "fact": "Found on an Antarctic mountain about 4,000 m (13,000 ft) up."
+      "fact": "Found on an Antarctic mountain about 4,000 m (13,000 ft) up.",
+      "image": {
+        "file": "images/dinos/glacialisaurus.jpg",
+        "width": 640,
+        "height": 320,
+        "clear": false,
+        "artist": "Leví B. Martínez-Reza",
+        "license": "Attribution",
+        "source": "https://commons.wikimedia.org/wiki/File:Glacialisaurus2.jpg"
+      }
     },
     {
       "id": "antarctopelta",
@@ -1838,7 +2549,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ankylosaur",
       "lengthM": 4,
-      "fact": "The first dinosaur ever found in Antarctica, in 1986."
+      "fact": "The first dinosaur ever found in Antarctica, in 1986.",
+      "image": {
+        "file": "images/dinos/antarctopelta.jpg",
+        "width": 640,
+        "height": 426,
+        "clear": false,
+        "artist": "Rjcastillo",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Antarctopelta_Oliveroi_20250105.jpg"
+      }
     },
     {
       "id": "trinisaura",
@@ -1859,7 +2579,16 @@ window.DINO_DB = {
       "diet": "Herbivore",
       "group": "Ornithopod",
       "lengthM": 1.5,
-      "fact": "Named after Trinidad Díaz, the first Argentine woman geologist to work in Antarctica."
+      "fact": "Named after Trinidad Díaz, the first Argentine woman geologist to work in Antarctica.",
+      "image": {
+        "file": "images/dinos/trinisaura.png",
+        "width": 640,
+        "height": 241,
+        "clear": true,
+        "artist": "Levi bernardo",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Trinisaura2_flipped_transparent.png"
+      }
     }
   ]
 };

@@ -1,24 +1,29 @@
 # fun-with-dinosaurs
 
-Fun with dinosaurs: a database of dinosaurs organized by **where they walked on Earth**, plus a multiple-choice browser game built on top of it.
+**Dino Explorer** is a picture quiz for kids about where the dinosaurs lived on Earth. It's built on a database of 81 dinosaurs organized by the places their fossils were found.
 
 ## Play
 
-Open `index.html` in any modern browser. Double-clicking it works; you don't need a server.
+Open `index.html` in any modern browser. Double-clicking it works; you don't need a server or an internet connection.
 
 ### Game modes
 | Mode | You see | You pick |
 | --- | --- | --- |
-| 🌍 Where did it roam? | A dinosaur, with clues about its name, era and diet | The continent it lived on |
-| 🦕 Who roamed here? | A country and continent where fossils were found | The dinosaur |
-| ⛏️ Fossil hunter | A dinosaur | The country where its fossils were dug up |
-| 🎲 Mixed | A random mix of all three | |
+| 🌍 Where did it live? | A big picture of a dinosaur, with clues | The continent it lived on |
+| 🦕 Who lived here? | A country's flag and name | The dinosaur, from picture cards |
+| ⛏️ Fossil hunter | A big picture of a dinosaur | The country where its fossils were dug up |
+| 🎲 Surprise me! | A random mix of all three | |
 
-**Settings:** 5, 10 or 20 questions · Easy (3 choices), Normal (4) or Hard (6, with wrong answers from the same continent) · which continents to include.
+**Settings:** the player's name · 5, 10 or 20 questions · 🥚 Easy (3 choices), 🦖 Medium (4) or 🔥 T. rex hard (6, with wrong answers from the same continent) · which continents to explore.
 
-After each answer you get a fact card about the dinosaur. At the end you see your score, your best streak, your best score for that setup (saved in the browser), and a list of the questions you missed. You can answer with the number keys **1–6**.
+**Kid-friendly extras:**
+- Big, colorful dinosaur pictures.
+- An egg trail that hatches 🐣 for every right answer.
+- Cheers that use the player's name, plus streaks, celebration bursts and happy sounds. The sounds can be switched off with the 🔊 button.
+- A fact card after every question, with sizes compared to school buses, cars or kids.
+- A rank and stars at the end (Dino Egg → Baby Raptor → Dino Ranger → T. rex Champion), a "Dinos you found" collection, and a review of the ones you missed.
 
-The **Explore database** tab shows every record in a table you can filter and search.
+You can also answer with the number keys **1–6**. The **Dino Book** tab is a picture gallery of every dinosaur that you can filter and search.
 
 ## The database
 
@@ -43,22 +48,43 @@ The **Explore database** tab shows every record in a table you can filter and se
 
 Locations use **present-day** continents and countries (the land was arranged differently back then). Dates and sizes are approximate.
 
-### Editing the data
+## Pictures
 
-After changing `data/dinosaurs.json`, run:
+The dinosaur pictures are freely licensed paleoart from [Wikimedia Commons](https://commons.wikimedia.org/). They are saved in `images/dinos/`, so the game works offline.
+
+- Most of them (56 of 81) come from a matching "TD" series of side-view restorations with see-through backgrounds, nearly all by **TotalDino**.
+- The rest are hand-picked life restorations.
+
+`data/images.json` records each picture's source file, artist and license. The game shows that credit under every picture in the fact cards and the Dino Book. Pictures with a see-through background stand in a little sky-and-grass scene; the others get a white photo frame.
+
+To change a picture, set the Commons file name in `OVERRIDES` in `scripts/fetch_images.py` and run (needs internet):
+
+```sh
+python3 scripts/fetch_images.py --only spinosaurus
+python3 scripts/build_data.py
+```
+
+The fetch script downloads the picture, shrinks it to 640 px wide with macOS's built-in `sips`, and checks whether its background is see-through.
+
+## Editing the data
+
+After changing `data/dinosaurs.json` or `data/images.json`, run:
 
 ```sh
 python3 scripts/build_data.py
 ```
 
-The script checks the data (no duplicate IDs, every country listed in the table, each country's continent included in the dinosaur's continents, valid periods and diets, `mya` in the right order). Then it regenerates `data/dinosaurs.js`, the copy the game loads. That copy exists because browsers don't let a page `fetch()` a local JSON file when you open it from disk.
+The script checks the data: no duplicate IDs, every country listed in the table, each country's continent included in the dinosaur's continents, valid periods and diets, `mya` in the right order, and every picture file present. Then it regenerates `data/dinosaurs.js`, the copy the game loads. That copy exists because browsers don't let a page `fetch()` a local JSON file when you open it from disk.
 
 ## Files
 ```
-index.html             game + database explorer
+index.html               game, results and Dino Book
 styles.css
-game.js                question generation, game flow, explorer
-data/dinosaurs.json    the database (edit this)
-data/dinosaurs.js      generated copy for the browser (don't edit)
-scripts/build_data.py  validator + generator
+game.js                  question generation, game flow, sounds, Dino Book
+data/dinosaurs.json      the database (edit this)
+data/images.json         picture credits and sizes (written by fetch_images.py)
+data/dinosaurs.js        generated copy for the browser (don't edit)
+images/dinos/            one picture per dinosaur
+scripts/build_data.py    validator + generator
+scripts/fetch_images.py  picture finder/downloader
 ```

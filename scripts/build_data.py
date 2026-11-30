@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "dinosaurs.json"
 OUT = ROOT / "data" / "dinosaurs.js"
+IMAGES = ROOT / "data" / "images.json"
 
 REQUIRED = {
     "id": str, "name": str, "meaning": str, "continents": list,
@@ -71,12 +72,32 @@ def validate(db):
     return errors
 
 
+def attach_images(db):
+    """Merge data/images.json (from fetch_images.py) into each dinosaur."""
+    if not IMAGES.exists():
+        return []
+    images = json.loads(IMAGES.read_text(encoding="utf-8"))
+    problems = []
+    for d in db["dinosaurs"]:
+        img = images.get(d["id"])
+        if not img:
+            problems.append(f"{d['id']}: no picture (game will show an emoji)")
+            continue
+        if not (ROOT / img["file"]).exists():
+            problems.append(f"{d['id']}: missing file {img['file']}")
+            continue
+        d["image"] = {k: img[k] for k in ("file", "width", "height", "clear", "artist", "license", "source")}
+    return problems
+
+
 def main():
     db = json.loads(SRC.read_text(encoding="utf-8"))
     errors = validate(db)
     if errors:
         print("Database has problems:", *errors, sep="\n  ")
         return 1
+    for warning in attach_images(db):
+        print("  warning:", warning)
 
     payload = json.dumps(db, ensure_ascii=False, indent=2)
     OUT.write_text(
