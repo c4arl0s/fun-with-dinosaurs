@@ -291,6 +291,21 @@ legend { font-weight: 800; font-size: 1.35rem; margin-block-end: 0.7rem; padding
     linear-gradient(#bfe8ff 0 70%, var(--grass) 70%);
 }
 .tile-title { font-weight: 800; font-size: 1.15rem; }
+/* "Guess the dino!" tile: a mystery silhouette with a big question mark. */
+.mystery-pic { position: relative; display: grid; place-items: center; }
+.mystery-pic img { inline-size: 100%; block-size: 100%; object-fit: contain; filter: brightness(0) opacity(0.85); }
+.mystery-pic::after {
+  content: "?" / "";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-fun);
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: var(--sun);
+  text-shadow: 0 3px 0 var(--ink), 2px 0 0 var(--ink), -2px 0 0 var(--ink), 0 -2px 0 var(--ink);
+}
 .tile-desc { color: var(--ink-soft); font-size: 0.95rem; }
 .mode-tile input:checked + .tile-body { background: #fff3bf; transform: translateY(-4px); box-shadow: 0 9px 0 var(--ink); }
 .mode-tile input:checked + .tile-body::after,
@@ -498,6 +513,10 @@ legend { font-weight: 800; font-size: 1.35rem; margin-block-end: 0.7rem; padding
   font-size: 1.05rem;
 }
 .choice-icon { font-size: 2.2rem; line-height: 1; }
+/* Long dinosaur names wrap nicely instead of spilling out of the button. */
+.choice .label { flex: 1 1 auto; min-inline-size: 0; overflow-wrap: break-word; hyphens: auto; }
+.choices:not(.picture-choices) .label.long { font-size: 1.1rem; }
+.choice .mark { flex: none; }
 .choice.is-correct, .choice.is-wrong { opacity: 1; }
 .choice.is-correct { background: var(--good-bg); border-color: var(--good); box-shadow: 0 6px 0 var(--good); }
 .choice.is-wrong { background: var(--bad-bg); border-color: var(--bad); box-shadow: 0 6px 0 var(--bad); }

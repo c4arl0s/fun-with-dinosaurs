@@ -9,10 +9,13 @@ Open `index.html` in any modern browser. Double-clicking it works; you don't nee
 ### Game modes
 | Mode | You see | You pick |
 | --- | --- | --- |
+| ❓ Guess the dino! *(default)* | A big picture of a mystery dinosaur, with where it lived and what it ate | Its name, from a shuffled list of dinosaur names |
 | 🌍 Where did it live? | A big picture of a dinosaur, with clues | The continent it lived on |
 | 🦕 Who lived here? | A country's flag and name | The dinosaur, from picture cards |
 | ⛏️ Fossil hunter | A big picture of a dinosaur | The country where its fossils were dug up |
-| 🎲 Surprise me! | A random mix of all three | |
+| 🎲 Surprise me! | A random mix of all four | |
+
+In **Guess the dino!**, 🥚 Easy mixes in names of dinosaurs with a very different body shape and gives a hint (what the name means). 🔥 T. rex hard mixes in look-alikes, like other two-legged hunters or other long necks.
 
 **Settings:** the player's name · 5, 10 or 20 questions · 🥚 Easy (3 choices), 🦖 Medium (4) or 🔥 T. rex hard (6, with wrong answers from the same continent) · which continents to explore.
 

@@ -2433,11 +2433,11 @@ window.DINO_DB = {
       "image": {
         "file": "images/dinos/minmi.jpg",
         "width": 640,
-        "height": 480,
+        "height": 425,
         "clear": false,
-        "artist": "Mistvan",
+        "artist": "Matt Martyniuk (Dinoguy2)",
         "license": "CC BY-SA 4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Minmi-01-ZOO.Dvur.Kralove.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Minmi_model_aus.jpg"
       }
     },
     {
