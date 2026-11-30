@@ -75,7 +75,7 @@ OVERRIDES = {
     "fukuiraptor": "Fukuiraptor BW.jpg",
     "diamantinasaurus": "Diamantinasaurus.png",
     "leaellynasaura": "Leaellynasaura transparent.png",
-    "minmi": "Minmi-01-ZOO.Dvur.Kralove.jpg",
+    "minmi": "Minmi model aus.jpg",  # no name sign in the shot (matters for "Guess the dino!")
     "wintonotitan": "Wintonotitan.png",
     "glacialisaurus": "Glacialisaurus2.jpg",
     "antarctopelta": "Antarctopelta Oliveroi 20250105.jpg",

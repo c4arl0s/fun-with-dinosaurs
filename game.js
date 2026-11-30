@@ -20,6 +20,7 @@
     Asia: "🌏", Australia: "🦘", Antarctica: "🐧",
   };
   const MODE_LABEL = {
+    name: "❓ Guess the dino!",
     continent: "🌍 Where did it live?",
     dino: "🦕 Who lived here?",
     country: "⛏️ Fossil hunter",
@@ -168,6 +169,48 @@
   }
 
   // ---------- question builders ----------
+  // Broad body shapes, used to pick look-alike (or very different) dinosaurs.
+  const BODY_TYPE = {
+    Theropod: "two-legged hunter", "Early saurischian": "two-legged hunter",
+    Sauropod: "long neck", Sauropodomorph: "long neck",
+    Hadrosaur: "beaked plant-eater", Ornithopod: "beaked plant-eater", "Early ornithischian": "beaked plant-eater",
+    Stegosaur: "armored", Ankylosaur: "armored",
+    Ceratopsian: "horned or domed", Pachycephalosaur: "horned or domed",
+  };
+  const bodyOf = (d) => BODY_TYPE[d.group] ?? d.group;
+
+  // Look at the picture and pick the right name.
+  function buildNameQuestion(dino, difficulty) {
+    const n = CHOICES_BY_DIFFICULTY[difficulty] - 1;
+    const others = DINOS.filter((d) => d !== dino);
+    const lookAlikes = others.filter((d) => bodyOf(d) === bodyOf(dino));
+    let distractors;
+    if (difficulty === "easy") {
+      // Dinosaurs with a very different body shape.
+      distractors = takeDistractors(others.filter((d) => bodyOf(d) !== bodyOf(dino)), others, n);
+    } else if (difficulty === "hard") {
+      // Look-alikes with the same body shape are the trickiest.
+      distractors = takeDistractors(lookAlikes, others, n);
+    } else {
+      distractors = takeDistractors(others, [], n);
+    }
+    const clues = [
+      ["Lived in", dino.continents.join(" and ")],
+      ["Ate", DIET_LABEL[dino.diet]],
+    ];
+    if (difficulty === "easy") clues.unshift(["Hint: its name means", `“${dino.meaning}”`]);
+    return {
+      mode: "name",
+      dino,
+      prompt: "What is this dinosaur's name?",
+      imageAlt: "Mystery dinosaur",
+      clues,
+      answer: dino.name,
+      options: shuffle([dino, ...distractors]).map((d) => ({ value: d.name, label: d.name })),
+      reviewAnswer: `This one is ${dino.name}`,
+    };
+  }
+
   function buildContinentQuestion(dino, difficulty) {
     const answer = pick(dino.continents);
     const others = CONTINENTS.filter((c) => !dino.continents.includes(c));
@@ -238,7 +281,12 @@
     };
   }
 
-  const BUILDERS = { continent: buildContinentQuestion, dino: buildDinoQuestion, country: buildCountryQuestion };
+  const BUILDERS = {
+    name: buildNameQuestion,
+    continent: buildContinentQuestion,
+    dino: buildDinoQuestion,
+    country: buildCountryQuestion,
+  };
 
   // ---------- state ----------
   const state = {
@@ -306,7 +354,7 @@
   function startGame(settings) {
     const pool = DINOS.filter((d) => d.continents.some((c) => settings.continents.includes(c)));
     const chosen = shuffle(pool).slice(0, Math.min(settings.rounds, pool.length));
-    const modes = ["continent", "dino", "country"];
+    const modes = Object.keys(BUILDERS);
     Object.assign(state, {
       settings,
       questions: chosen.map((d) => BUILDERS[settings.mode === "mixed" ? pick(modes) : settings.mode](d, settings.difficulty)),
@@ -346,7 +394,7 @@
       );
     } else {
       hero.className = "hero hero-dino";
-      hero.replaceChildren(dinoImg(q.dino, { priority: true, cls: "hero-img" }));
+      hero.replaceChildren(dinoImg(q.dino, { alt: q.imageAlt ?? q.dino.name, priority: true, cls: "hero-img" }));
     }
   }
 
@@ -369,8 +417,10 @@
           el("span", { class: "num", "aria-hidden": "true", text: String(i + 1) }),
           opt.dino
             ? dinoImg(opt.dino, { alt: "", cls: "choice-img" })
-            : el("span", { class: "choice-icon", "aria-hidden": "true", text: opt.icon }),
-          el("span", { class: "label", text: opt.label }),
+            : opt.icon
+              ? el("span", { class: "choice-icon", "aria-hidden": "true", text: opt.icon })
+              : null,
+          el("span", { class: `label ${opt.label.length > 14 ? "long" : ""}`, text: opt.label }),
         ])
       )
     );
