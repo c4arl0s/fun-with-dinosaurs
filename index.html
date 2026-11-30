@@ -10,21 +10,30 @@
   <script src="game.js" defer></script>
 </head>
 <body>
-  <a href="#main" class="skip-link visually-hidden">Skip to main content</a>
+  <!-- Text marked with data-i18n is replaced by game.js when the language changes. -->
+  <a href="#main" class="skip-link visually-hidden" data-i18n="skip">Skip to main content</a>
 
   <header class="site-header">
     <p class="logo">
       <img src="images/dinos/tyrannosaurus.png" alt="" width="640" height="213" class="logo-img">
-      <span>Dino Explorer</span>
+      <span data-i18n="brand">Dino Explorer</span>
     </p>
-    <nav aria-label="Primary">
+    <nav aria-label="Primary" data-i18n-aria-label="navLabel">
       <ul role="list">
-        <li><button type="button" class="nav-btn" data-nav="setup" aria-pressed="true"><span aria-hidden="true">🎮</span> Play</button></li>
-        <li><button type="button" class="nav-btn" data-nav="explore" aria-pressed="false"><span aria-hidden="true">📖</span> Dino Book</button></li>
+        <li><button type="button" class="nav-btn" data-nav="setup" aria-pressed="true"><span aria-hidden="true">🎮</span> <span data-i18n="navPlay">Play</span></button></li>
+        <li><button type="button" class="nav-btn" data-nav="explore" aria-pressed="false"><span aria-hidden="true">📖</span> <span data-i18n="navBook">Dino Book</span></button></li>
         <li>
           <button type="button" id="sound-btn" class="nav-btn sound-btn" aria-pressed="true">
-            <span id="sound-icon" aria-hidden="true">🔊</span><span class="visually-hidden">Sound</span>
+            <span id="sound-icon" aria-hidden="true">🔊</span><span class="visually-hidden" data-i18n="sound">Sound</span>
           </button>
+        </li>
+        <li>
+          <label class="nav-btn lang-switch" lang="es">
+            <span class="lang-flag" aria-hidden="true">🇺🇸</span>
+            <input type="checkbox" switch id="lang-switch">
+            <span class="lang-flag" aria-hidden="true">🇲🇽</span>
+            <span>Español</span>
+          </label>
         </li>
       </ul>
     </nav>
@@ -34,18 +43,18 @@
     <!-- SETUP -->
     <section id="view-setup" class="view">
       <div class="intro">
-        <h1 id="setup-title" tabindex="-1">Where did the dinosaurs live?</h1>
-        <p class="lead">Become a dino explorer! Dinosaur fossils have been dug up all over the world. Can you guess where each one lived?</p>
+        <h1 id="setup-title" tabindex="-1" data-i18n="setupTitle">Where did the dinosaurs live?</h1>
+        <p class="lead" data-i18n="setupLead">Become a dino explorer! Dinosaur fossils have been dug up all over the world. Can you guess where each one lived?</p>
       </div>
 
       <form id="setup-form" class="panel setup-card">
         <div class="name-field">
-          <label for="player-name"><span aria-hidden="true">🧑‍🚀</span> What's your name, explorer?</label>
+          <label for="player-name"><span aria-hidden="true">🧑‍🚀</span> <span data-i18n="nameLabel">What's your name, explorer?</span></label>
           <input id="player-name" name="player" type="text" autocomplete="given-name" maxlength="20" spellcheck="false">
         </div>
 
         <fieldset>
-          <legend><span class="step" aria-hidden="true">1</span> Pick a game</legend>
+          <legend><span class="step" aria-hidden="true">1</span> <span data-i18n="step1">Pick a game</span></legend>
           <div class="mode-grid">
             <label class="mode-tile">
               <input type="radio" name="mode" value="name" checked>
@@ -53,40 +62,40 @@
                 <span class="mode-img mystery-pic">
                   <img src="images/dinos/parasaurolophus.png" alt="" width="640" height="228">
                 </span>
-                <span class="tile-title"><span aria-hidden="true">❓</span> Guess the dino!</span>
-                <span class="tile-desc">See a picture. Pick its name.</span>
+                <span class="tile-title"><span aria-hidden="true">❓</span> <span data-i18n="modeNameTitle">Guess the dino!</span></span>
+                <span class="tile-desc" data-i18n="modeNameDesc">See a picture. Pick its name.</span>
               </span>
             </label>
             <label class="mode-tile">
               <input type="radio" name="mode" value="continent">
               <span class="tile-body">
                 <img src="images/dinos/stegosaurus.png" alt="" width="640" height="274" class="mode-img">
-                <span class="tile-title"><span aria-hidden="true">🌍</span> Where did it live?</span>
-                <span class="tile-desc">See a dinosaur. Pick its continent.</span>
+                <span class="tile-title"><span aria-hidden="true">🌍</span> <span data-i18n="modeContinentTitle">Where did it live?</span></span>
+                <span class="tile-desc" data-i18n="modeContinentDesc">See a dinosaur. Pick its continent.</span>
               </span>
             </label>
             <label class="mode-tile">
               <input type="radio" name="mode" value="dino">
               <span class="tile-body">
                 <img src="images/dinos/triceratops.png" alt="" width="640" height="256" class="mode-img">
-                <span class="tile-title"><span aria-hidden="true">🦕</span> Who lived here?</span>
-                <span class="tile-desc">See a country. Pick the dinosaur.</span>
+                <span class="tile-title"><span aria-hidden="true">🦕</span> <span data-i18n="modeDinoTitle">Who lived here?</span></span>
+                <span class="tile-desc" data-i18n="modeDinoDesc">See a country. Pick the dinosaur.</span>
               </span>
             </label>
             <label class="mode-tile">
               <input type="radio" name="mode" value="country">
               <span class="tile-body">
                 <img src="images/dinos/spinosaurus.png" alt="" width="640" height="213" class="mode-img">
-                <span class="tile-title"><span aria-hidden="true">⛏️</span> Fossil hunter</span>
-                <span class="tile-desc">Pick the country where it was dug up.</span>
+                <span class="tile-title"><span aria-hidden="true">⛏️</span> <span data-i18n="modeCountryTitle">Fossil hunter</span></span>
+                <span class="tile-desc" data-i18n="modeCountryDesc">Pick the country where it was dug up.</span>
               </span>
             </label>
             <label class="mode-tile">
               <input type="radio" name="mode" value="mixed">
               <span class="tile-body">
                 <img src="images/dinos/velociraptor.png" alt="" width="640" height="213" class="mode-img">
-                <span class="tile-title"><span aria-hidden="true">🎲</span> Surprise me!</span>
-                <span class="tile-desc">A mix of all four games.</span>
+                <span class="tile-title"><span aria-hidden="true">🎲</span> <span data-i18n="modeMixedTitle">Surprise me!</span></span>
+                <span class="tile-desc" data-i18n="modeMixedDesc">A mix of all four games.</span>
               </span>
             </label>
           </div>
@@ -94,7 +103,7 @@
 
         <div class="setup-row">
           <fieldset>
-            <legend><span class="step" aria-hidden="true">2</span> How many questions?</legend>
+            <legend><span class="step" aria-hidden="true">2</span> <span data-i18n="step2">How many questions?</span></legend>
             <div class="pill-group">
               <label class="pill"><input type="radio" name="rounds" value="5"><span>5</span></label>
               <label class="pill"><input type="radio" name="rounds" value="10" checked><span>10</span></label>
@@ -103,23 +112,23 @@
           </fieldset>
 
           <fieldset>
-            <legend><span class="step" aria-hidden="true">3</span> How hard?</legend>
+            <legend><span class="step" aria-hidden="true">3</span> <span data-i18n="step3">How hard?</span></legend>
             <div class="pill-group">
-              <label class="pill"><input type="radio" name="difficulty" value="easy"><span><span aria-hidden="true">🥚</span> Easy</span></label>
-              <label class="pill"><input type="radio" name="difficulty" value="normal" checked><span><span aria-hidden="true">🦖</span> Medium</span></label>
-              <label class="pill"><input type="radio" name="difficulty" value="hard"><span><span aria-hidden="true">🔥</span> T. rex hard</span></label>
+              <label class="pill"><input type="radio" name="difficulty" value="easy"><span><span aria-hidden="true">🥚</span> <span data-i18n="easy">Easy</span></span></label>
+              <label class="pill"><input type="radio" name="difficulty" value="normal" checked><span><span aria-hidden="true">🦖</span> <span data-i18n="medium">Medium</span></span></label>
+              <label class="pill"><input type="radio" name="difficulty" value="hard"><span><span aria-hidden="true">🔥</span> <span data-i18n="hard">T. rex hard</span></span></label>
             </div>
           </fieldset>
         </div>
 
         <fieldset>
-          <legend><span class="step" aria-hidden="true">4</span> Where do you want to explore?</legend>
+          <legend><span class="step" aria-hidden="true">4</span> <span data-i18n="step4">Where do you want to explore?</span></legend>
           <div class="continent-grid" id="continent-options"></div>
         </fieldset>
 
         <p id="setup-error" class="error" role="alert"></p>
 
-        <button type="submit" class="btn btn-go">Let's go! <span aria-hidden="true">🦖</span></button>
+        <button type="submit" class="btn btn-go"><span data-i18n="go">Let's go!</span> <span aria-hidden="true">🦖</span></button>
       </form>
     </section>
 
@@ -128,9 +137,9 @@
       <div class="game-top">
         <p id="q-count" class="visually-hidden"></p>
         <ol id="egg-trail" class="egg-trail" aria-hidden="true"></ol>
-        <p class="badge">Score <strong id="score">0</strong> <span aria-hidden="true">⭐</span></p>
-        <p class="badge">In a row <strong id="streak">0</strong> <span aria-hidden="true">🔥</span></p>
-        <button type="button" id="quit-btn" class="btn btn-small"><span aria-hidden="true">🏠</span> Quit</button>
+        <p class="badge"><span data-i18n="score">Score</span> <strong id="score">0</strong> <span aria-hidden="true">⭐</span></p>
+        <p class="badge"><span data-i18n="inARow">In a row</span> <strong id="streak">0</strong> <span aria-hidden="true">🔥</span></p>
+        <button type="button" id="quit-btn" class="btn btn-small"><span aria-hidden="true">🏠</span> <span data-i18n="quit">Quit</span></button>
       </div>
 
       <article id="question-card" class="panel question-card">
@@ -140,12 +149,12 @@
         <dl class="clues" id="clues"></dl>
 
         <div class="choices" id="choices" role="group" aria-labelledby="question-title"></div>
-        <p class="kbd-hint" aria-hidden="true">Tip: you can press the number keys to answer.</p>
+        <p class="kbd-hint" aria-hidden="true" data-i18n="kbdHint">Tip: you can press the number keys to answer.</p>
 
         <div id="feedback" class="feedback" role="status"></div>
         <div id="fact-card" class="fact-card" hidden></div>
 
-        <button type="button" id="next-btn" class="btn btn-go" hidden>Next dino <span aria-hidden="true">→</span></button>
+        <button type="button" id="next-btn" class="btn btn-go" hidden><span id="next-label">Next dino</span> <span aria-hidden="true">→</span></button>
       </article>
     </section>
 
@@ -154,28 +163,28 @@
       <div class="panel results-card">
         <p class="rank-icon" id="rank-icon" aria-hidden="true"></p>
         <h1 id="results-title" tabindex="-1"></h1>
-        <p class="rank">You are a <strong id="rank-title"></strong></p>
+        <p class="rank"><span data-i18n="yourRank">You are a</span> <strong id="rank-title"></strong></p>
         <p class="stars" id="stars" role="img"></p>
         <p class="big-score"><span id="final-score">0</span> / <span id="final-total">0</span></p>
         <p id="results-msg" class="results-msg"></p>
         <ul role="list" class="results-stats">
-          <li><span aria-hidden="true">🔥</span> Most in a row: <strong id="best-streak">0</strong></li>
-          <li><span aria-hidden="true">🏆</span> Your best: <strong id="best-score">–</strong></li>
+          <li><span aria-hidden="true">🔥</span> <span data-i18n="mostInARow">Most in a row:</span> <strong id="best-streak">0</strong></li>
+          <li><span aria-hidden="true">🏆</span> <span data-i18n="yourBest">Your best:</span> <strong id="best-score">–</strong></li>
         </ul>
         <div class="results-actions">
-          <button type="button" id="again-btn" class="btn btn-go"><span aria-hidden="true">🔁</span> Play again</button>
-          <button type="button" id="settings-btn" class="btn btn-alt"><span aria-hidden="true">🎮</span> Pick a new game</button>
-          <button type="button" id="book-btn" class="btn btn-alt"><span aria-hidden="true">📖</span> Open the Dino Book</button>
+          <button type="button" id="again-btn" class="btn btn-go"><span aria-hidden="true">🔁</span> <span data-i18n="playAgain">Play again</span></button>
+          <button type="button" id="settings-btn" class="btn btn-alt"><span aria-hidden="true">🎮</span> <span data-i18n="newGame">Pick a new game</span></button>
+          <button type="button" id="book-btn" class="btn btn-alt"><span aria-hidden="true">📖</span> <span data-i18n="openBook">Open the Dino Book</span></button>
         </div>
       </div>
 
       <section id="collection" class="results-section" hidden>
-        <h2><span aria-hidden="true">🦖</span> Dinos you found</h2>
+        <h2><span aria-hidden="true">🦖</span> <span data-i18n="found">Dinos you found</span></h2>
         <ul role="list" id="collection-list" class="collect-grid"></ul>
       </section>
 
       <section id="review" class="results-section" hidden>
-        <h2><span aria-hidden="true">🔍</span> Let's learn these ones</h2>
+        <h2><span aria-hidden="true">🔍</span> <span data-i18n="learn">Let's learn these ones</span></h2>
         <ul role="list" id="review-list" class="review-list"></ul>
       </section>
     </section>
@@ -183,19 +192,17 @@
     <!-- EXPLORE -->
     <section id="view-explore" class="view" hidden>
       <div class="intro">
-        <h1 id="explore-title" tabindex="-1">The Dino Book <span aria-hidden="true">📖</span></h1>
-        <p class="lead">Every dinosaur in the game and where its fossils were found. The continents were in different places back then, but these are the places you'd go to dig them up today!</p>
+        <h1 id="explore-title" tabindex="-1"><span data-i18n="bookTitle">The Dino Book</span> <span aria-hidden="true">📖</span></h1>
+        <p class="lead" data-i18n="bookLead">Every dinosaur in the game and where its fossils were found. The continents were in different places back then, but these are the places you'd go to dig them up today!</p>
       </div>
 
       <div class="panel explore-controls">
         <div class="field">
-          <label for="filter-continent">Continent</label>
-          <select id="filter-continent">
-            <option value="">🌍 All continents</option>
-          </select>
+          <label for="filter-continent" data-i18n="continentLabel">Continent</label>
+          <select id="filter-continent"></select>
         </div>
         <div class="field">
-          <label for="filter-search">Find a dino</label>
+          <label for="filter-search" data-i18n="findLabel">Find a dino</label>
           <input id="filter-search" type="search" autocomplete="off" spellcheck="false">
         </div>
         <p id="book-count" class="book-count" role="status"></p>
@@ -206,8 +213,8 @@
   </main>
 
   <footer class="site-footer">
-    <p>Fossil places use today's continents and countries. Sizes and dates are approximate.</p>
-    <p>Dinosaur pictures come from <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>. Many are by TotalDino, and every artist and license is listed in the Dino Book.</p>
+    <p data-i18n="footer1">Fossil places use today's continents and countries. Sizes and dates are approximate.</p>
+    <p><span data-i18n="footer2a">Dinosaur pictures come from</span> <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>. <span data-i18n="footer2b">Many are by TotalDino, and every artist and license is listed in the Dino Book.</span></p>
   </footer>
 
   <div id="confetti" class="confetti" aria-hidden="true"></div>
