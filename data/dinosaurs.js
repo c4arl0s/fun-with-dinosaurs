@@ -161,6 +161,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_TD.png"
+      },
+      "es": {
+        "name": "Tiranosaurio rex",
+        "meaning": "Rey lagarto tirano",
+        "site": "Formación Hell Creek, Montana",
+        "fact": "Tenía una de las mordidas más fuertes de cualquier animal terrestre, ¡tan fuerte que trituraba huesos!"
       }
     },
     {
@@ -192,6 +198,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Triceratops_TD.png"
+      },
+      "es": {
+        "name": "Tricerátops",
+        "meaning": "Cara con tres cuernos",
+        "site": "Formación Hell Creek, Montana",
+        "fact": "Vivió en la misma época y lugar que el T. rex, y algunos de sus fósiles tienen marcas de mordidas de T. rex."
       }
     },
     {
@@ -224,6 +236,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Stegosaurus_TD.png"
+      },
+      "es": {
+        "name": "Estegosaurio",
+        "meaning": "Lagarto con techo",
+        "site": "Formación Morrison, Colorado",
+        "fact": "Las púas de su cola tienen un apodo en inglés, 'thagomizer', que salió de una tira cómica."
       }
     },
     {
@@ -256,6 +274,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Allosaurus_TD.png"
+      },
+      "es": {
+        "name": "Alosaurio",
+        "meaning": "Lagarto diferente",
+        "site": "Cantera Cleveland-Lloyd, Utah",
+        "fact": "Era el gran depredador más común de su época en Norteamérica. En la cantera Cleveland-Lloyd de Utah se han encontrado miles de sus huesos."
       }
     },
     {
@@ -286,6 +310,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC0",
         "source": "https://commons.wikimedia.org/wiki/File:Brontosaurus_TD.png"
+      },
+      "es": {
+        "name": "Brontosaurio",
+        "meaning": "Lagarto trueno",
+        "site": "Formación Morrison, Wyoming",
+        "fact": "Durante más de cien años los científicos lo consideraron un Apatosaurio, hasta que un estudio de 2015 le devolvió su nombre."
       }
     },
     {
@@ -316,6 +346,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Diplodocus_TD.png"
+      },
+      "es": {
+        "name": "Diplodocus",
+        "meaning": "Doble viga",
+        "site": "Formación Morrison, Colorado y Utah",
+        "fact": "Su larga cola, como un látigo, tenía unas 80 vértebras."
       }
     },
     {
@@ -346,6 +382,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC0",
         "source": "https://commons.wikimedia.org/wiki/File:Apatosaurus_TD.png"
+      },
+      "es": {
+        "name": "Apatosaurio",
+        "meaning": "Lagarto engañoso",
+        "site": "Formación Morrison, Wyoming y Colorado",
+        "fact": "Lo llamaron 'lagarto engañoso' porque algunos huesos de su cola se parecían a los de los mosasaurios, unos reptiles marinos."
       }
     },
     {
@@ -376,6 +418,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC0",
         "source": "https://commons.wikimedia.org/wiki/File:Deinonychus_TD.png"
+      },
+      "es": {
+        "name": "Deinonico",
+        "meaning": "Garra terrible",
+        "site": "Formación Cloverly, Montana",
+        "fact": "Su descubrimiento en los años 60 ayudó a convencer a los científicos de que los dinosaurios eran animales activos, parecidos a las aves."
       }
     },
     {
@@ -407,6 +455,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_TD.png"
+      },
+      "es": {
+        "name": "Anquilosaurio",
+        "meaning": "Lagarto fusionado",
+        "site": "Formación Hell Creek, Montana",
+        "fact": "Movía un pesado mazo de hueso al final de su cola, y placas de hueso cubrían su cuerpo como un tanque."
       }
     },
     {
@@ -438,6 +492,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_TD.png"
+      },
+      "es": {
+        "name": "Parasaurolofo",
+        "meaning": "Casi lagarto con cresta",
+        "site": "Formación Dinosaur Park, Alberta",
+        "fact": "Su larga cresta hueca pudo funcionar como un trombón para hacer llamados graves y retumbantes."
       }
     },
     {
@@ -468,6 +528,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_TD.png"
+      },
+      "es": {
+        "name": "Paquicefalosaurio",
+        "meaning": "Lagarto de cabeza gruesa",
+        "site": "Formación Hell Creek, Montana",
+        "fact": "La cúpula de su cráneo tenía hasta 25 cm de hueso sólido."
       }
     },
     {
@@ -499,6 +565,12 @@ window.DINO_DB = {
         "artist": "Connor Ashbridge",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Edmontosaurus_regalis.png"
+      },
+      "es": {
+        "name": "Edmontosaurio",
+        "meaning": "Lagarto de Edmonton",
+        "site": "Formación Horseshoe Canyon, Alberta",
+        "fact": "Un fósil momificado conservó su piel, ¡incluida una cresta carnosa en la cabeza como la de un gallo!"
       }
     },
     {
@@ -529,6 +601,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Albertosaurus_TD.png"
+      },
+      "es": {
+        "name": "Albertosaurio",
+        "meaning": "Lagarto de Alberta",
+        "site": "Formación Horseshoe Canyon, Alberta",
+        "fact": "En un sitio de Alberta se encontraron más de 20 juntos, lo que sugiere que quizá vivían en grupos."
       }
     },
     {
@@ -559,6 +637,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC0",
         "source": "https://commons.wikimedia.org/wiki/File:Styracosaurus_TD.png"
+      },
+      "es": {
+        "name": "Estiracosaurio",
+        "meaning": "Lagarto con púas",
+        "site": "Formación Dinosaur Park, Alberta",
+        "fact": "Su gola tenía de cuatro a seis púas largas, y tenía un gran cuerno en la nariz."
       }
     },
     {
@@ -589,6 +673,12 @@ window.DINO_DB = {
         "artist": "Nobu Tamura (http://spinops.blogspot.com)",
         "license": "CC BY-SA 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Chasmosaurus_BW_transparent.png"
+      },
+      "es": {
+        "name": "Chasmosaurio",
+        "meaning": "Lagarto con aberturas",
+        "site": "Formación Dinosaur Park, Alberta",
+        "fact": "Su enorme gola tenía grandes huecos en el hueso que la hacían más ligera."
       }
     },
     {
@@ -619,6 +709,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Coelophysis_TD.png"
+      },
+      "es": {
+        "name": "Celofisis",
+        "meaning": "Forma hueca",
+        "site": "Ghost Ranch, Nuevo México",
+        "fact": "Se encontraron cientos de esqueletos juntos en Ghost Ranch. Es el fósil oficial del estado de Nuevo México."
       }
     },
     {
@@ -649,6 +745,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Dilophosaurus_TD.png"
+      },
+      "es": {
+        "name": "Dilofosaurio",
+        "meaning": "Lagarto de dos crestas",
+        "site": "Formación Kayenta, Arizona",
+        "fact": "El animal real no tenía una gola en el cuello ni escupía veneno. ¡Y era mucho más grande que el de las películas!"
       }
     },
     {
@@ -679,6 +781,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Maiasaura_TD.png"
+      },
+      "es": {
+        "name": "Maiasaura",
+        "meaning": "Lagarto buena madre",
+        "site": "Egg Mountain, Montana",
+        "fact": "Sus nidos llenos de huevos y crías muestran que los padres cuidaban a sus pequeños."
       }
     },
     {
@@ -711,6 +819,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_TD.png"
+      },
+      "es": {
+        "name": "Ceratosaurio",
+        "meaning": "Lagarto con cuerno",
+        "site": "Formación Morrison, Colorado",
+        "fact": "Tenía un cuerno como una cuchilla en la nariz y una fila de pequeñas placas de hueso en la espalda."
       }
     },
     {
@@ -741,6 +855,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Camarasaurus_TD.png"
+      },
+      "es": {
+        "name": "Camarasaurio",
+        "meaning": "Lagarto con cámaras",
+        "site": "Formación Morrison, Colorado",
+        "fact": "Es el saurópodo más común de la Formación Morrison de Norteamérica."
       }
     },
     {
@@ -771,6 +891,12 @@ window.DINO_DB = {
         "artist": "Fred Wierum",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration.png"
+      },
+      "es": {
+        "name": "Utahraptor",
+        "meaning": "Ladrón de Utah",
+        "site": "Formación Cedar Mountain, Utah",
+        "fact": "Es el raptor más grande que se conoce. ¡La garra en forma de hoz de su pie medía más de 20 cm!"
       }
     },
     {
@@ -801,6 +927,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Acrocanthosaurus_TD.png"
+      },
+      "es": {
+        "name": "Acrocantosaurio",
+        "meaning": "Lagarto de espinas altas",
+        "site": "Formación Antlers, Oklahoma",
+        "fact": "Unas espinas altas en su columna formaban una cresta gruesa y musculosa a lo largo de su espalda."
       }
     },
     {
@@ -832,6 +964,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Ornithomimus_TD.png"
+      },
+      "es": {
+        "name": "Ornitomimo",
+        "meaning": "Imitador de aves",
+        "site": "Formación Horseshoe Canyon, Alberta",
+        "fact": "Se parecía mucho a un avestruz, tenía plumas y probablemente era uno de los dinosaurios más rápidos."
       }
     },
     {
@@ -862,6 +1000,12 @@ window.DINO_DB = {
         "artist": "Nobu Tamura (http://spinops.blogspot.com)",
         "license": "CC BY-SA 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Coahuilaceratops_NT.jpg"
+      },
+      "es": {
+        "name": "Coahuilaceratops",
+        "meaning": "Cara con cuernos de Coahuila",
+        "site": "Formación Cerro del Pueblo, Coahuila",
+        "fact": "Los cuernos sobre sus ojos quizá medían más de 1 m, de los más largos de cualquier dinosaurio con cuernos."
       }
     },
     {
@@ -892,6 +1036,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_TD.png"
+      },
+      "es": {
+        "name": "Argentinosaurio",
+        "meaning": "Lagarto de Argentina",
+        "site": "Formación Huincul, Neuquén",
+        "fact": "Uno de los animales terrestres más grandes de la historia. ¡Una sola de sus vértebras es casi tan alta como una persona adulta!"
       }
     },
     {
@@ -922,6 +1072,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_TD.png"
+      },
+      "es": {
+        "name": "Giganotosaurio",
+        "meaning": "Lagarto gigante del sur",
+        "site": "Formación Candeleros, Neuquén",
+        "fact": "Era un poco más largo que el T. rex, pero de cuerpo más ligero."
       }
     },
     {
@@ -952,6 +1108,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Carnotaurus_TD.png"
+      },
+      "es": {
+        "name": "Carnotauro",
+        "meaning": "Toro carnívoro",
+        "site": "Formación La Colonia, Chubut",
+        "fact": "Tenía dos cuernos como de toro sobre los ojos, ¡y sus brazos eran todavía más pequeñitos que los del T. rex!"
       }
     },
     {
@@ -982,6 +1144,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_TD.png"
+      },
+      "es": {
+        "name": "Herrerasaurio",
+        "meaning": "Lagarto de Herrera",
+        "site": "Formación Ischigualasto, San Juan",
+        "fact": "Uno de los primeros dinosaurios conocidos, un cazador del comienzo de la era de los dinosaurios."
       }
     },
     {
@@ -1012,6 +1180,12 @@ window.DINO_DB = {
         "artist": "w:en:user:Debivort",
         "license": "CC BY-SA 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Eoraptor_lunensis.png"
+      },
+      "es": {
+        "name": "Eoraptor",
+        "meaning": "Ladrón del amanecer",
+        "site": "Formación Ischigualasto, San Juan",
+        "fact": "Del tamaño de un zorro, es uno de los dinosaurios más antiguos jamás encontrados."
       }
     },
     {
@@ -1042,6 +1216,12 @@ window.DINO_DB = {
         "artist": "Fred Wierum",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Amargasaurus_Reconstruction_Fred_Wierum.png"
+      },
+      "es": {
+        "name": "Amargasaurio",
+        "meaning": "Lagarto de La Amarga",
+        "site": "Formación La Amarga, Neuquén",
+        "fact": "Tenía dos filas de espinas altas a lo largo del cuello."
       }
     },
     {
@@ -1072,6 +1252,12 @@ window.DINO_DB = {
         "artist": "UnexpectedDinoLesson",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Patagotitan_TD.png"
+      },
+      "es": {
+        "name": "Patagotitán",
+        "meaning": "Titán de la Patagonia",
+        "site": "Formación Cerro Barcino, Chubut",
+        "fact": "Su réplica en el Museo Americano de Historia Natural es tan larga que su cabeza se asoma fuera de la sala."
       }
     },
     {
@@ -1102,6 +1288,12 @@ window.DINO_DB = {
         "artist": "Bidnat",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Mapusaurus_Reconstruction.png"
+      },
+      "es": {
+        "name": "Mapusaurio",
+        "meaning": "Lagarto de la tierra",
+        "site": "Formación Huincul, Neuquén",
+        "fact": "Se encontraron varios enterrados juntos, lo que sugiere que quizá cazaban en grupo."
       }
     },
     {
@@ -1132,6 +1324,12 @@ window.DINO_DB = {
         "artist": "Fred Wierum",
         "license": "CC BY 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Irritator_Life_Reconstruction.jpg"
+      },
+      "es": {
+        "name": "Irritator",
+        "meaning": "El que irrita",
+        "site": "Formación Santana, Ceará",
+        "fact": "Lo llamaron así porque los científicos se irritaron al descubrir que unos vendedores de fósiles habían alterado su cráneo con yeso."
       }
     },
     {
@@ -1162,6 +1360,12 @@ window.DINO_DB = {
         "artist": "JohnnyMingau",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Staurikosaurus-mingau-colour.png"
+      },
+      "es": {
+        "name": "Estauricosaurio",
+        "meaning": "Lagarto de la Cruz del Sur",
+        "site": "Formación Santa Maria, Rio Grande do Sul",
+        "fact": "Uno de los dinosaurios más antiguos de Brasil. Su nombre viene de la Cruz del Sur, unas estrellas que solo se ven desde el hemisferio sur."
       }
     },
     {
@@ -1193,6 +1397,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Spinosaurus_TD.png"
+      },
+      "es": {
+        "name": "Espinosaurio",
+        "meaning": "Lagarto con espinas",
+        "site": "Capas de Kem Kem, Marruecos",
+        "fact": "Tenía una enorme vela en la espalda y pasaba mucho tiempo en los ríos cazando peces."
       }
     },
     {
@@ -1224,6 +1434,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_TD.png"
+      },
+      "es": {
+        "name": "Carcarodontosaurio",
+        "meaning": "Lagarto con dientes de tiburón",
+        "site": "Capas de Kem Kem, Marruecos",
+        "fact": "Su nombre viene de sus dientes con bordes de sierra, parecidos a los del gran tiburón blanco."
       }
     },
     {
@@ -1254,6 +1470,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Giraffatitan_TD.png"
+      },
+      "es": {
+        "name": "Giraffatitán",
+        "meaning": "Jirafa titánica",
+        "site": "Formación Tendaguru",
+        "fact": "Su esqueleto en el Museo de Historia Natural de Berlín es uno de los dinosaurios montados más altos del mundo."
       }
     },
     {
@@ -1284,6 +1506,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_TD.png"
+      },
+      "es": {
+        "name": "Kentrosaurio",
+        "meaning": "Lagarto espinoso",
+        "site": "Formación Tendaguru",
+        "fact": "Un primo africano del Estegosaurio, con púas largas en los hombros y la cola."
       }
     },
     {
@@ -1314,6 +1542,12 @@ window.DINO_DB = {
         "artist": "Connor Ashbridge",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Suchomimus_tenerensis.png"
+      },
+      "es": {
+        "name": "Suchomimo",
+        "meaning": "Imitador de cocodrilo",
+        "site": "Formación Elrhaz, desierto del Teneré",
+        "fact": "Su hocico largo, como de cocodrilo, era perfecto para atrapar peces."
       }
     },
     {
@@ -1344,6 +1578,12 @@ window.DINO_DB = {
         "artist": "Audrey.m.horn",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_nigeriensis_restoration.png"
+      },
+      "es": {
+        "name": "Ouranosaurio",
+        "meaning": "Lagarto monitor valiente",
+        "site": "Formación Elrhaz, desierto del Teneré",
+        "fact": "Tenía una cresta alta a lo largo de la espalda, sostenida por espinas largas."
       }
     },
     {
@@ -1374,6 +1614,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Nigersaurus_TD.png"
+      },
+      "es": {
+        "name": "Nigersaurio",
+        "meaning": "Lagarto de Níger",
+        "site": "Formación Elrhaz, desierto del Teneré",
+        "fact": "Su boca ancha y plana tenía más de 500 dientes, ¡y un diente gastado podía reemplazarse en unas dos semanas!"
       }
     },
     {
@@ -1406,6 +1652,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Massospondylus_TD.png"
+      },
+      "es": {
+        "name": "Masospondilo",
+        "meaning": "Vértebra más larga",
+        "site": "Formación Elliot, Sudáfrica",
+        "fact": "Algunos de los nidos de dinosaurio más antiguos que se conocen, con embriones dentro de los huevos, son suyos."
       }
     },
     {
@@ -1436,6 +1688,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Majungasaurus_TD.png"
+      },
+      "es": {
+        "name": "Majungasaurio",
+        "meaning": "Lagarto de Mahajanga",
+        "site": "Formación Maevarano, Mahajanga",
+        "fact": "Marcas de dientes en sus huesos muestran que a veces se comía a otros de su misma especie."
       }
     },
     {
@@ -1466,6 +1724,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_TD.png"
+      },
+      "es": {
+        "name": "Heterodontosaurio",
+        "meaning": "Lagarto con dientes diferentes",
+        "site": "Formación Elliot, Cabo Oriental",
+        "fact": "Tenía tres tipos de dientes, ¡incluidos unos colmillos!"
       }
     },
     {
@@ -1497,6 +1761,12 @@ window.DINO_DB = {
         "artist": "Jack Wood",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Lesothosaurus_diagnosticus.png"
+      },
+      "es": {
+        "name": "Lesothosaurio",
+        "meaning": "Lagarto de Lesoto",
+        "site": "Formación Elliot, Lesoto",
+        "fact": "Un comedor de plantas pequeño y rápido, nombrado en honor al país de Lesoto."
       }
     },
     {
@@ -1530,6 +1800,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Iguanodon_TD.png"
+      },
+      "es": {
+        "name": "Iguanodonte",
+        "meaning": "Diente de iguana",
+        "site": "Mina de carbón de Bernissart, Bélgica",
+        "fact": "Su pulgar era una gran púa, ¡y los primeros científicos se la pusieron en la nariz por error!"
       }
     },
     {
@@ -1560,6 +1836,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Megalosaurus_TD.png"
+      },
+      "es": {
+        "name": "Megalosaurio",
+        "meaning": "Gran lagarto",
+        "site": "Caliza de Taynton, Oxfordshire, Inglaterra",
+        "fact": "En 1824 se convirtió en el primer dinosaurio en recibir un nombre científico."
       }
     },
     {
@@ -1590,6 +1872,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Baryonyx_TD.png"
+      },
+      "es": {
+        "name": "Barionix",
+        "meaning": "Garra pesada",
+        "site": "Arcilla de Weald, Surrey, Inglaterra",
+        "fact": "Se encontraron escamas de pez en su estómago, lo que prueba que comía peces."
       }
     },
     {
@@ -1621,6 +1909,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Compsognathus_TD.png"
+      },
+      "es": {
+        "name": "Compsognato",
+        "meaning": "Mandíbula elegante",
+        "site": "Caliza de Solnhofen, Baviera, Alemania",
+        "fact": "Uno de los dinosaurios más pequeños, del tamaño de un pavo. ¡Un fósil tiene una lagartija en el estómago!"
       }
     },
     {
@@ -1651,6 +1945,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_TD.png"
+      },
+      "es": {
+        "name": "Arqueoptérix",
+        "meaning": "Ala antigua",
+        "site": "Caliza de Solnhofen, Baviera",
+        "fact": "Mitad dinosaurio, mitad ave: tenía alas con plumas, pero también dientes y una cola larga y huesuda."
       }
     },
     {
@@ -1683,6 +1983,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Plateosaurus_TD.png"
+      },
+      "es": {
+        "name": "Plateosaurio",
+        "meaning": "Lagarto ancho",
+        "site": "Trossingen, Alemania",
+        "fact": "Se han encontrado más de 100 esqueletos, así que los científicos lo conocen muy bien."
       }
     },
     {
@@ -1713,6 +2019,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Hypsilophodon_TD.png"
+      },
+      "es": {
+        "name": "Hipsilofodonte",
+        "meaning": "Diente con cresta alta",
+        "site": "Formación Wessex, isla de Wight",
+        "fact": "Un comedor de plantas pequeño y rápido de la isla de Wight, en Inglaterra."
       }
     },
     {
@@ -1743,6 +2055,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Scelidosaurus_TD.png"
+      },
+      "es": {
+        "name": "Escelidosaurio",
+        "meaning": "Lagarto de patas",
+        "site": "Lutita de Charmouth, Dorset, Inglaterra",
+        "fact": "Uno de los primeros dinosaurios acorazados, cubierto de filas de botones de hueso."
       }
     },
     {
@@ -1773,6 +2091,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Europasaurus_TD.png"
+      },
+      "es": {
+        "name": "Europasaurio",
+        "meaning": "Lagarto de Europa",
+        "site": "Cantera Langenberg, Baja Sajonia",
+        "fact": "Un mini saurópodo que vivía en una isla. Como había poca comida, su especie evolucionó para ser pequeña."
       }
     },
     {
@@ -1803,6 +2127,12 @@ window.DINO_DB = {
         "artist": "Anonymous Dinonerd",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Magyarosaurus_dacus.jpg"
+      },
+      "es": {
+        "name": "Magyarosaurio",
+        "meaning": "Lagarto magiar",
+        "site": "Cuenca de Hațeg, Transilvania",
+        "fact": "Otro mini saurópodo, de una isla en lo que hoy es Transilvania."
       }
     },
     {
@@ -1834,6 +2164,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Velociraptor_TD.png"
+      },
+      "es": {
+        "name": "Velocirraptor",
+        "meaning": "Ladrón veloz",
+        "site": "Formación Djadochta, desierto de Gobi",
+        "fact": "El animal real era del tamaño de un pavo y tenía plumas, no como el de las películas."
       }
     },
     {
@@ -1865,6 +2201,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Protoceratops_TD.png"
+      },
+      "es": {
+        "name": "Protoceratops",
+        "meaning": "Primera cara con cuernos",
+        "site": "Formación Djadochta, desierto de Gobi",
+        "fact": "El famoso fósil de los 'Dinosaurios luchadores' muestra a uno peleando con un Velocirraptor."
       }
     },
     {
@@ -1895,6 +2237,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Oviraptor_TD.png"
+      },
+      "es": {
+        "name": "Oviraptor",
+        "meaning": "Ladrón de huevos",
+        "site": "Formación Djadochta, desierto de Gobi",
+        "fact": "Su nombre significa 'ladrón de huevos', pero fósiles posteriores mostraron a sus parientes empollando sus propios huevos."
       }
     },
     {
@@ -1925,6 +2273,12 @@ window.DINO_DB = {
         "artist": "PaleoNeolitic",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png"
+      },
+      "es": {
+        "name": "Galimimo",
+        "meaning": "Imitador de gallina",
+        "site": "Formación Nemegt, desierto de Gobi",
+        "fact": "Un corredor parecido a un avestruz, famoso por la escena de la estampida en Jurassic Park."
       }
     },
     {
@@ -1955,6 +2309,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_TD.png"
+      },
+      "es": {
+        "name": "Terizinosaurio",
+        "meaning": "Lagarto guadaña",
+        "site": "Formación Nemegt, desierto de Gobi",
+        "fact": "Tenía garras de casi 1 m de largo, pero probablemente comía plantas."
       }
     },
     {
@@ -1986,6 +2346,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Tarbosaurus_TD.png"
+      },
+      "es": {
+        "name": "Tarbosaurio",
+        "meaning": "Lagarto alarmante",
+        "site": "Formación Nemegt, desierto de Gobi",
+        "fact": "Un primo asiático muy cercano del T. rex."
       }
     },
     {
@@ -2016,6 +2382,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Deinocheirus_TD.png"
+      },
+      "es": {
+        "name": "Deinoqueiro",
+        "meaning": "Mano terrible",
+        "site": "Formación Nemegt, desierto de Gobi",
+        "fact": "Durante casi 50 años solo se conocían sus brazos gigantes. Fósiles posteriores mostraron un gigante con pico de pato y una joroba."
       }
     },
     {
@@ -2046,6 +2418,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_TD.png"
+      },
+      "es": {
+        "name": "Mamenquisaurio",
+        "meaning": "Lagarto de Mamenxi",
+        "site": "Formación Shaximiao, Sichuan",
+        "fact": "Tenía uno de los cuellos más largos de cualquier animal, como la mitad de su cuerpo."
       }
     },
     {
@@ -2076,6 +2454,12 @@ window.DINO_DB = {
         "artist": "User:Smokeybjb (Edits by User:Paleocolour)",
         "license": "CC BY-SA 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Shunosaurus_life_restoration.jpg"
+      },
+      "es": {
+        "name": "Shunosaurio",
+        "meaning": "Lagarto de Shu",
+        "site": "Formación Shaximiao inferior, Sichuan",
+        "fact": "Un saurópodo con un pequeño mazo con púas al final de la cola."
       }
     },
     {
@@ -2106,6 +2490,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Guanlong_TD.png"
+      },
+      "es": {
+        "name": "Guanlong",
+        "meaning": "Dragón con corona",
+        "site": "Formación Shishugou, Xinjiang",
+        "fact": "Un pariente temprano del T. rex con una vistosa cresta en la cabeza."
       }
     },
     {
@@ -2136,6 +2526,12 @@ window.DINO_DB = {
         "artist": "Ddinodan",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_lingyuanensis.png"
+      },
+      "es": {
+        "name": "Sinosauroptérix",
+        "meaning": "Ala de lagarto chino",
+        "site": "Formación Yixian, Liaoning",
+        "fact": "El primer dinosaurio no aviano encontrado con plumas. Su cola tenía rayas de color jengibre y blanco."
       }
     },
     {
@@ -2166,6 +2562,12 @@ window.DINO_DB = {
         "artist": "Fred Wierum",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Microraptor_Restoration.png"
+      },
+      "es": {
+        "name": "Microrraptor",
+        "meaning": "Ladrón pequeño",
+        "site": "Formación Jiufotang, Liaoning",
+        "fact": "Tenía alas con plumas en los brazos y en las patas, y sus plumas eran de un negro brillante con reflejos de arcoíris."
       }
     },
     {
@@ -2196,6 +2598,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Yutyrannus_TD.png"
+      },
+      "es": {
+        "name": "Yutyrannus",
+        "meaning": "Tirano con plumas",
+        "site": "Formación Yixian, Liaoning",
+        "fact": "El animal más grande que se sabe que tuvo plumas. Era un pariente temprano del T. rex."
       }
     },
     {
@@ -2228,6 +2636,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_TD.png"
+      },
+      "es": {
+        "name": "Psitacosaurio",
+        "meaning": "Lagarto loro",
+        "site": "Formación Yixian, Liaoning",
+        "fact": "Su nombre viene de su pico como de loro. Algunos fósiles todavía muestran los colores de su piel."
       }
     },
     {
@@ -2258,6 +2672,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Rajasaurus_TD.png"
+      },
+      "es": {
+        "name": "Rajasaurio",
+        "meaning": "Lagarto rey",
+        "site": "Formación Lameta, Guyarat",
+        "fact": "El 'lagarto rey' de la India tenía un cuerno pequeño en la cabeza."
       }
     },
     {
@@ -2288,6 +2708,12 @@ window.DINO_DB = {
         "artist": "Nobu Tamura (https://spinops.blogspot.com)",
         "license": "CC BY 2.5",
         "source": "https://commons.wikimedia.org/wiki/File:Fukuiraptor_BW.jpg"
+      },
+      "es": {
+        "name": "Fukuiraptor",
+        "meaning": "Ladrón de Fukui",
+        "site": "Formación Kitadani, Fukui",
+        "fact": "Uno de los primeros grandes dinosaurios carnívoros encontrados en Japón."
       }
     },
     {
@@ -2318,6 +2744,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_TD.png"
+      },
+      "es": {
+        "name": "Muttaburrasaurio",
+        "meaning": "Lagarto de Muttaburra",
+        "site": "Formación Mackunda, Queensland",
+        "fact": "Tenía un bulto en el hocico que quizá le ayudaba a hacer sonidos."
       }
     },
     {
@@ -2348,6 +2780,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC0",
         "source": "https://commons.wikimedia.org/wiki/File:Australovenator_TD.png"
+      },
+      "es": {
+        "name": "Australovenator",
+        "meaning": "Cazador del sur",
+        "site": "Formación Winton, Queensland",
+        "fact": "Apodado 'Banjo', es el dinosaurio carnívoro más completo encontrado en Australia."
       }
     },
     {
@@ -2378,6 +2816,12 @@ window.DINO_DB = {
         "artist": "Artwork: T. Tischler, Australian Age of Dinosaurs Museum of Natural History.",
         "license": "CC BY 2.5",
         "source": "https://commons.wikimedia.org/wiki/File:Diamantinasaurus.png"
+      },
+      "es": {
+        "name": "Diamantinasaurio",
+        "meaning": "Lagarto de Diamantina",
+        "site": "Formación Winton, Queensland",
+        "fact": "Apodado 'Matilda', este gigante comedor de plantas se encontró cerca de Banjo."
       }
     },
     {
@@ -2408,6 +2852,12 @@ window.DINO_DB = {
         "artist": "Danny Cicchetti",
         "license": "CC BY-SA 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Leaellynasaura_transparent.png"
+      },
+      "es": {
+        "name": "Leaellynasaura",
+        "meaning": "Lagarto de Leaellyn",
+        "site": "Dinosaur Cove, Victoria",
+        "fact": "Vivía cerca del Polo Sur y sobrevivía meses de oscuridad en invierno."
       }
     },
     {
@@ -2438,6 +2888,12 @@ window.DINO_DB = {
         "artist": "Matt Martyniuk (Dinoguy2)",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Minmi_model_aus.jpg"
+      },
+      "es": {
+        "name": "Minmi",
+        "meaning": "Nombrado por el cruce de Minmi",
+        "site": "Formación Bungil, Queensland",
+        "fact": "Un pequeño dinosaurio acorazado. Su nombre es uno de los más cortos de todos los dinosaurios."
       }
     },
     {
@@ -2468,6 +2924,12 @@ window.DINO_DB = {
         "artist": "Artwork: T. Tischler, Australian Age of Dinosaurs Museum of Natural History.",
         "license": "CC BY 2.5",
         "source": "https://commons.wikimedia.org/wiki/File:Wintonotitan.png"
+      },
+      "es": {
+        "name": "Wintonotitán",
+        "meaning": "Titán de Winton",
+        "site": "Formación Winton, Queensland",
+        "fact": "Sus primeros huesos se encontraron en 1974, pero los científicos no le dieron su propio nombre hasta 2009."
       }
     },
     {
@@ -2498,6 +2960,12 @@ window.DINO_DB = {
         "artist": "TotalDino",
         "license": "CC BY 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_TD.png"
+      },
+      "es": {
+        "name": "Criolofosaurio",
+        "meaning": "Lagarto con cresta congelada",
+        "site": "Formación Hanson, monte Kirkpatrick",
+        "fact": "La cresta de su cabeza parecía un copete, por eso lo apodaron 'Elvisaurio'."
       }
     },
     {
@@ -2528,6 +2996,12 @@ window.DINO_DB = {
         "artist": "Leví B. Martínez-Reza",
         "license": "Attribution",
         "source": "https://commons.wikimedia.org/wiki/File:Glacialisaurus2.jpg"
+      },
+      "es": {
+        "name": "Glacialisaurio",
+        "meaning": "Lagarto helado",
+        "site": "Formación Hanson, monte Kirkpatrick",
+        "fact": "Se encontró en una montaña de la Antártida, a unos 4,000 m de altura."
       }
     },
     {
@@ -2558,6 +3032,12 @@ window.DINO_DB = {
         "artist": "Rjcastillo",
         "license": "CC BY-SA 4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Antarctopelta_Oliveroi_20250105.jpg"
+      },
+      "es": {
+        "name": "Antarctopelta",
+        "meaning": "Escudo antártico",
+        "site": "Formación Santa Marta, isla James Ross",
+        "fact": "El primer dinosaurio encontrado en la Antártida, en 1986."
       }
     },
     {
@@ -2588,7 +3068,65 @@ window.DINO_DB = {
         "artist": "Levi bernardo",
         "license": "CC BY-SA 3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Trinisaura2_flipped_transparent.png"
+      },
+      "es": {
+        "name": "Trinisaura",
+        "meaning": "Lagarto de Trini",
+        "site": "Formación Snow Hill Island, isla James Ross",
+        "fact": "Nombrada en honor a Trinidad Díaz, la primera geóloga argentina que trabajó en la Antártida."
       }
     }
-  ]
+  ],
+  "i18n": {
+    "es": {
+      "continents": {
+        "North America": "Norteamérica",
+        "South America": "Sudamérica",
+        "Europe": "Europa",
+        "Africa": "África",
+        "Asia": "Asia",
+        "Australia": "Australia",
+        "Antarctica": "Antártida"
+      },
+      "countries": {
+        "United States": "Estados Unidos",
+        "Canada": "Canadá",
+        "Mexico": "México",
+        "Argentina": "Argentina",
+        "Brazil": "Brasil",
+        "United Kingdom": "Reino Unido",
+        "Belgium": "Bélgica",
+        "Germany": "Alemania",
+        "France": "Francia",
+        "Spain": "España",
+        "Portugal": "Portugal",
+        "Switzerland": "Suiza",
+        "Romania": "Rumania",
+        "Egypt": "Egipto",
+        "Morocco": "Marruecos",
+        "Algeria": "Argelia",
+        "Niger": "Níger",
+        "Tanzania": "Tanzania",
+        "South Africa": "Sudáfrica",
+        "Lesotho": "Lesoto",
+        "Zimbabwe": "Zimbabue",
+        "Madagascar": "Madagascar",
+        "Mongolia": "Mongolia",
+        "China": "China",
+        "Russia": "Rusia",
+        "India": "India",
+        "Japan": "Japón",
+        "Australia": "Australia",
+        "Antarctica": "Antártida"
+      },
+      "periods": {
+        "Late Triassic": "Triásico tardío",
+        "Early Jurassic": "Jurásico temprano",
+        "Middle Jurassic": "Jurásico medio",
+        "Late Jurassic": "Jurásico tardío",
+        "Early Cretaceous": "Cretácico temprano",
+        "Late Cretaceous": "Cretácico tardío"
+      }
+    }
+  }
 };

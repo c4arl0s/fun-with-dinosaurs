@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "data" / "dinosaurs.json"
 OUT = ROOT / "data" / "dinosaurs.js"
 IMAGES = ROOT / "data" / "images.json"
+TRANSLATIONS = ROOT / "data" / "translations"
 
 REQUIRED = {
     "id": str, "name": str, "meaning": str, "continents": list,
@@ -90,6 +91,42 @@ def attach_images(db):
     return problems
 
 
+def attach_translations(db):
+    """Merge data/translations/<lang>.json into the database.
+
+    Each dinosaur gets d[lang] = {name, meaning, site, fact}, and the
+    lookup tables for continents, countries and periods go into
+    db["i18n"][lang]. Every entry must be translated."""
+    errors = []
+    db["i18n"] = {}
+    for path in sorted(TRANSLATIONS.glob("*.json")):
+        tr = json.loads(path.read_text(encoding="utf-8"))
+        lang = tr["language"]
+        where = path.relative_to(ROOT)
+        tables = {"continents": db["continents"], "countries": list(db["countries"]),
+                  "periods": sorted({d["period"] for d in db["dinosaurs"]})}
+        for table, keys in tables.items():
+            for key in keys:
+                if not tr.get(table, {}).get(key):
+                    errors.append(f"{where}: {table} is missing '{key}'")
+        names = set()
+        for d in db["dinosaurs"]:
+            entry = tr.get("dinosaurs", {}).get(d["id"])
+            missing = [f for f in ("name", "meaning", "site", "fact") if not (entry or {}).get(f)]
+            if missing:
+                errors.append(f"{where}: {d['id']} is missing {', '.join(missing)}")
+                continue
+            if entry["name"] in names:
+                errors.append(f"{where}: duplicate name '{entry['name']}'")
+            names.add(entry["name"])
+            d[lang] = {f: entry[f] for f in ("name", "meaning", "site", "fact")}
+        extra = set(tr.get("dinosaurs", {})) - {d["id"] for d in db["dinosaurs"]}
+        if extra:
+            errors.append(f"{where}: unknown dinosaur ids {sorted(extra)}")
+        db["i18n"][lang] = {t: tr[t] for t in tables}
+    return errors
+
+
 def main():
     db = json.loads(SRC.read_text(encoding="utf-8"))
     errors = validate(db)
@@ -98,6 +135,10 @@ def main():
         return 1
     for warning in attach_images(db):
         print("  warning:", warning)
+    errors = attach_translations(db)
+    if errors:
+        print("Translations have problems:", *errors, sep="\n  ")
+        return 1
 
     payload = json.dumps(db, ensure_ascii=False, indent=2)
     OUT.write_text(

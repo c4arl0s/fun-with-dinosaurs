@@ -28,6 +28,14 @@ In **Guess the dino!**, 🥚 Easy mixes in names of dinosaurs with a very differ
 
 You can also answer with the number keys **1–6**. The **Dino Book** tab is a picture gallery of every dinosaur that you can filter and search.
 
+### English / Español
+The game starts in English. The **🇺🇸 / 🇲🇽 Español** switch in the top bar changes the whole game to Spanish, and you can flip it at any time, even in the middle of a question. In Spanish:
+- All instructions, buttons, questions, cheers and results are in Spanish.
+- Dinosaur names use their Spanish forms (Tiranosaurio rex, Tricerátops, Estegosaurio, Velocirraptor…).
+- Name meanings, fun facts, dig sites, continents, countries and time periods are translated.
+
+The Dino Book search finds dinosaurs by their English or Spanish name. The game remembers the language you picked last time.
+
 ## The database
 
 `data/dinosaurs.json` is the source of truth. It has 81 dinosaurs from all 7 continents and 29 countries.
@@ -51,6 +59,10 @@ You can also answer with the number keys **1–6**. The **Dino Book** tab is a p
 
 Locations use **present-day** continents and countries (the land was arranged differently back then). Dates and sizes are approximate.
 
+### Translations
+
+`data/translations/es.json` holds the Spanish text for the data: each dinosaur's `name`, `meaning`, `site` and `fact` (by `id`), plus the names of continents, countries and periods. The game's own words (instructions, buttons, messages) live in the `STRINGS` table at the top of `game.js`. To add another language, add a file like `es.json` and a matching `STRINGS` entry.
+
 ## Pictures
 
 The dinosaur pictures are freely licensed paleoart from [Wikimedia Commons](https://commons.wikimedia.org/). They are saved in `images/dinos/`, so the game works offline.
@@ -71,13 +83,20 @@ The fetch script downloads the picture, shrinks it to 640 px wide with macOS's b
 
 ## Editing the data
 
-After changing `data/dinosaurs.json` or `data/images.json`, run:
+After changing `data/dinosaurs.json`, `data/images.json` or a translation file, run:
 
 ```sh
 python3 scripts/build_data.py
 ```
 
-The script checks the data: no duplicate IDs, every country listed in the table, each country's continent included in the dinosaur's continents, valid periods and diets, `mya` in the right order, and every picture file present. Then it regenerates `data/dinosaurs.js`, the copy the game loads. That copy exists because browsers don't let a page `fetch()` a local JSON file when you open it from disk.
+The script checks the data:
+- no duplicate IDs;
+- every country listed in the table, and each country's continent included in the dinosaur's continents;
+- valid periods and diets, and `mya` in the right order;
+- every picture file present;
+- every dinosaur, continent, country and period translated.
+
+Then it regenerates `data/dinosaurs.js`, the copy the game loads. That copy exists because browsers don't let a page `fetch()` a local JSON file when you open it from disk.
 
 ## Files
 ```
@@ -86,6 +105,7 @@ styles.css
 game.js                  question generation, game flow, sounds, Dino Book
 data/dinosaurs.json      the database (edit this)
 data/images.json         picture credits and sizes (written by fetch_images.py)
+data/translations/es.json  Spanish names, meanings, facts and place names
 data/dinosaurs.js        generated copy for the browser (don't edit)
 images/dinos/            one picture per dinosaur
 scripts/build_data.py    validator + generator

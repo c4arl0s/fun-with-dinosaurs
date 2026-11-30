@@ -134,6 +134,44 @@ h1[tabindex="-1"]:focus { outline: none; }
 .nav-btn[aria-pressed="true"]:not(.sound-btn) { background: var(--sun); }
 .sound-btn { font-size: 1.3rem; padding-inline: 0.8rem; }
 
+/* English / Español switch. A checkbox with the `switch` attribute,
+   drawn the same way in every browser. */
+.lang-switch { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; }
+.lang-flag { font-size: 1.25rem; line-height: 1; }
+.lang-switch input {
+  appearance: none;
+  position: relative;
+  flex: none;
+  inline-size: 3.2rem;
+  block-size: 1.8rem;
+  margin: 0;
+  border: var(--outline);
+  border-radius: 999px;
+  background: #a5d8ff;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.lang-switch input::before {
+  content: "";
+  position: absolute;
+  inset: 2px auto 2px 2px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--ink);
+  @media (prefers-reduced-motion: no-preference) {
+    transition: translate 0.2s;
+  }
+}
+.lang-switch input:checked { background: var(--go); }
+.lang-switch input:checked::before { translate: 1.4rem 0; }
+.lang-switch input:focus-visible { outline: 4px solid var(--focus); outline-offset: 3px; }
+@media (forced-colors: active) {
+  .lang-switch input { border-color: CanvasText; background: Canvas; }
+  .lang-switch input::before { background: CanvasText; }
+  .lang-switch input:checked { background: Highlight; }
+}
+
 main {
   flex: 1;
   inline-size: min(100%, 64rem);
